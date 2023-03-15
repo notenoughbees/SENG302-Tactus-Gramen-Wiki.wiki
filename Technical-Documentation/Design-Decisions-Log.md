@@ -1,0 +1,1 @@
+Log for t<span dir="">echnical decision that will impact the architecture of the project (e.g. third party libraries used, database design, patterns implemented, UI/UX design and similar)</span>
