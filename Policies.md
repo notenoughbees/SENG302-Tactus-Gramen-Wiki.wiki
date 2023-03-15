@@ -20,11 +20,6 @@ Our Task DoD is a list of conditions that must be met before a task can be marke
 * UI aspects should also be included here to keep all interfaces consistent. We may refer to UI guidelines (as a separate document).
 
 
-* A sufficient amount of testing needs to be completed (unit, acceptance, manual, integration,...)
-* Before a story is marked 'Done' on our project management tool it must have been pushed to our dev branch.
-* dev branch must always be green (i.e. all tests pass, and the project can be built and run from dev at any time).
-* UI aspects should also be included here to keep all interfaces consistent. We may refer to UI guidelines (as a separate document).
-
 #### Sprint DoD
 
 As with the Task and Story DoDs, our Sprint DoD is a list of conditions which must be met before a sprint can be marked 'Done'. Our Sprint DoD are:
