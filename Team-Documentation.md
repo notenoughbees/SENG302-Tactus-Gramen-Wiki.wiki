@@ -4,14 +4,14 @@
 
 # Student Fact Sheets
 
-Angus:\
-Bede:\
-Danielle:\
-Jackie:\
-Justin:\
-Nathan:\
+Angus: \
+Bede: \
+Danielle: [danielle-fact-sheet](uploads/bab8af6dc716af990f48032ff073fc41/danielle-fact-sheet.docx)\
+Jackie: \
+Justin: \
+Nathan: \
 Priscilla: \
-Sofonias:
+Sofonias: 
 
 # Availability Timetable
 
