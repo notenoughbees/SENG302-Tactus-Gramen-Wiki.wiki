@@ -54,7 +54,7 @@ If the team faces a disagreement regarding the project:
 
 #### Manual Testing Policy
 
-Must be added to the manual testing excel sheet.
+Must be added to the manual testing [excel sheet](https://ucliveac-my.sharepoint.com/:x:/g/personal/jjo134_uclive_ac_nz/EQEFp2ka7tlHlch9FgvWv7sBpmPqgupst31SeybKaxuXwQ?e=Ewk02D).
 
 #### Conventions & Standards
 
