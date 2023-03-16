@@ -1,4 +1,5 @@
 _Research spike log (Library support for email sending)_
+Spike Duration: 8 hrs 
 
 We require third party library support to enable our application to send an email to users to validate their registration.Email sending functionality is required in User story #21 -Confirm Registration E-mail
 
@@ -19,3 +20,6 @@ We require third party library support to enable our application to send an emai
 
 **Cons**
 - Code might take longer to compile - Mail API may take up a lot of heap space allocated for JAVA 
+
+Total hours spent on Research spike: 
+- 4 hrs
