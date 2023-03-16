@@ -1,4 +1,4 @@
-**Research spike log (Library support for email sending)**
+_Research spike log (Library support for email sending)_
 
 We require third party library support to enable our application to send an email to users to validate their registration.Email sending functionality is required in User story #21 -Confirm Registration E-mail
 
