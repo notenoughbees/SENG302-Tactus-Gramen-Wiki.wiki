@@ -21,5 +21,5 @@ We require third party library support to enable our application to send an emai
 **Cons**
 - Code might take longer to compile & run - Mail API may take up a lot of heap space allocated for JAVA 
 
-Total hours spent on Research spike: 
+**Total hours spent on Research spike:** 
 - 4 hrs
