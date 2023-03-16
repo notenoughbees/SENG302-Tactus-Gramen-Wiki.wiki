@@ -10,7 +10,7 @@ Danielle: [danielle-fact-sheet](uploads/bab8af6dc716af990f48032ff073fc41/daniell
 Jackie: \
 Justin: \
 Nathan: \
-Priscilla: \
+Priscilla: [priscilla-fact-sheet](uploads/07b671ca702b497aef82df180976f73e/priscilla_fact_sheet.docx)\
 Sofonias: 
 
 # Availability Timetable
