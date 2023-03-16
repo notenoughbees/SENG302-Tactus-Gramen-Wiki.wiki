@@ -2,7 +2,7 @@ _Research spike log (Library support for email sending)_
 
 We require third party library support to enable our application to send an email to users to validate their registration.Email sending functionality is required in User story #21 -Confirm Registration E-mail
 
-**Proposed package **
+Proposed package
 - Manifest-Version: 1.0
 - Automatic-Module-Name: spring.boot.starter.mail
 - Build-Jdk-Spec: 17
@@ -11,10 +11,11 @@ We require third party library support to enable our application to send an emai
 - Implementation-Version: 3.0.2
 - Spring-Boot-Jar-Type: dependencies-starter
 
-**Pros **
+_Pros_
 - Relatively simple configuration & developer-friendly
 - No records of reported potential security threat 
 - Part of spring boot framework which we currently are using for building other parts of our application 
 - Support for multiple mail protocols (SMTP, POP, IMAP, MIME).
-**Cons **
+
+**Cons**
 - Code might take longer to compile - Mail API may take up a lot of heap space allocated for JAVA 
