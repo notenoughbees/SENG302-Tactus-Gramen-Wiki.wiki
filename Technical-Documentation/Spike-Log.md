@@ -19,7 +19,7 @@ We require third party library support to enable our application to send an emai
 - Support for multiple mail protocols (SMTP, POP, IMAP, MIME).
 
 **Cons**
-- Code might take longer to compile - Mail API may take up a lot of heap space allocated for JAVA 
+- Code might take longer to compile & run - Mail API may take up a lot of heap space allocated for JAVA 
 
 Total hours spent on Research spike: 
 - 4 hrs
