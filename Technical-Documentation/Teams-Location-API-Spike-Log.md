@@ -16,7 +16,7 @@ The API is accessed by sending an HTTP request with parameters for the location 
 - Simple HTTP connection to receive data instead of importing a library 
 
 **Cons**
-- API key required for use. Users will have to sign up and generate a key.
+- API key required for use. Developers will have to sign up and generate a key.
 
 
 **Total hours spent on Research spike:** 
