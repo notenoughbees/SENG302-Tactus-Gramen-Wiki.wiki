@@ -1,4 +1,4 @@
-[Design Decisions Log](Design Decisions Log)
+[Design Decisions Log](Technical Documentation/Design Decisions Log)
 
 [Manual Testing Log](Manual-Testing-Log)
 
