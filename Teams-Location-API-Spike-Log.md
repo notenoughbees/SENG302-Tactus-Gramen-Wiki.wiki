@@ -3,16 +3,17 @@ Spike Duration: 6 hrs
 
 We require third party library support to enable our application to get location data for autocomplete recommendations. Location autocomplete functionality is required in User story #14 - Teams location API and #15 - User Profile Location API. 
 
-"The Address Autocomplete API accepts free-form addresses and address parts as input, and delivers a JSON, GeoJSON, and XML object in response. In addition, you can specify location filters and biases to make the location search more focused."
+The API is accessed by sending an HTTP request with parameters for the location query. The API responds with a JSON of the top 5 matches for the query. 
  
 **Proposed package**
-- Module-Name: Geoapify
+- Name: Geoapify
 - Version 1.5.1 (current as of 17/03/2023)
 
 **_Pros_**
-- Able to access autocomplete functionality without unneeded functionality being imported
+- Able to access autocomplete functionality without other unneeded functionality
 - Developer friendly with example code supplied
 - Additional filters can be applied based on user location
+- Simple HTTP connection to receive data instead of importing a library 
 
 **Cons**
 - API key required for use. Users will have to sign up and generate a key.
