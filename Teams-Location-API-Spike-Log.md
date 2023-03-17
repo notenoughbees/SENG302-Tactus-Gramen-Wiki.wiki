@@ -20,4 +20,4 @@ The API is accessed by sending an HTTP request with parameters for the location 
 
 
 **Total hours spent on Research spike:** 
-- 3 hrs
+- 8 hrs
