@@ -22,4 +22,6 @@ If the teaching staff allows for the library to be used, it is your responsibili
 
 ---
 
-## Should we use a CSS framework to simplify, streamline, and improve both the implementation of styling and visual quality of our application?
+## Should we use a CSS framework to simplify, streamline, and improve both the implementation of styling and visual quality of our application? (3 hours)
+
+### Proposed third party library/package: **[Bootstrap](https://getbootstrap.com/)**
