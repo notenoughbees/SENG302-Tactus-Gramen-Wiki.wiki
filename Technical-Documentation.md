@@ -5,3 +5,5 @@
 [Schema Documentation](Technical Documentation/Schema Documentation)
 
 [Spike Log](Technical Documentation/Spike Log)
+
+[Teams Location API Spike Log](Technical Documentation/Teams Location API Spike Log)
