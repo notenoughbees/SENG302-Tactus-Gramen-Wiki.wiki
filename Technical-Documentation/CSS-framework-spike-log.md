@@ -8,7 +8,7 @@ The use of a CSS framework would help the team keep a consistent across the whol
 
 Bootstrap is licenced under a MIT licence meaning that everyone is free to use and modify their software as long as their MIT licence text is included in the program. Because their files are imported using a CDN link and we are not modifying their code, the Bootstrap licence text is automatically included with their files and we do not have to specifically place the licencing within out code.
 
-[Research Spike](https://eng-git.canterbury.ac.nz/seng302-2023/team-600/-/tree/U14-T18-CSS-framework-spike)
+#### [Research Spike](https://eng-git.canterbury.ac.nz/seng302-2023/team-600/-/tree/U14-T18-CSS-framework-spike)
 Over 2 hours and 45 minutes, I added the CSS library Bootstrap into the project on a separate branch off of the dev branch. Including the functionality of Bootstrap was quite easy as it only required a CDN link to the CSS file to be put into our header fragment and another JavaScript CDN link added at the top of every body tag in our program (this can be changed in the future to only be injected once). After the CDN links are added, to include the styling in our web pages, Bootstrap defined class names are added to any elements we want to style.
 
 #### Pros
