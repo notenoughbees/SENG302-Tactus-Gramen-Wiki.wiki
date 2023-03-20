@@ -4,7 +4,7 @@ The use of a CSS framework would help the team keep a consistent across the whol
 ## Question I am seeking to answer with the spike: Should we use a CSS framework to simplify, streamline, and improve both the implementation of styling and visual quality of our application?
 *(Spike duration 3 hours)*
 
-### Proposed third party library/package: **[Bootstrap v5.3.0](https://getbootstrap.com/)**
+### Proposed third party library/package: **[Bootstrap v5.2.3](https://getbootstrap.com/)**
 
 Bootstrap is licenced under a MIT licence meaning that everyone is free to use and modify their software as long as their MIT licence text is included in the program. Because their files are imported using a CDN link and we are not modifying their code, the Bootstrap licence text is automatically included with their files and we do not have to specifically place the licencing within out code.
 
