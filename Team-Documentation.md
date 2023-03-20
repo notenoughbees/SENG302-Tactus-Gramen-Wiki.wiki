@@ -4,7 +4,7 @@
 
 # Student Fact Sheets
 
-Angus: \
+Angus: [Angus_fact_sheet.docx](uploads/1b2f6c504ee019b0f3874e42c7130914/Angus_fact_sheet.docx)\
 Bede: [Bede-fact-sheet](uploads/190d1bba7276df5ae0528d87498074bd/Bede-fact-sheet__1\_.docx)\
 Danielle: [danielle-fact-sheet](uploads/bab8af6dc716af990f48032ff073fc41/danielle-fact-sheet.docx)\
 Jackie: \
