@@ -1,27 +1,16 @@
-All spikes must be time-boxed, as it would give an indication of how hard it will be for the team to pick up on the new codebase or new technology. The overall process to run a spike is a follow:
-
-Specify a question you want to answer
-Specify its duration, typically it should last for a few hours at most (typically no more than 2 or 3 working sessions, see Logging). After each session, you have to ask yourself whether it is worth continuing (by yourself).
-Write some example code, ideally in your own codebase (in a separate branch). The best outcome of a spike is a merge request.
-Evaluate the pros and cons of using that particular solution, including a discussion on how long it took you and your pain points.
-All of the above must be recorded in your wiki, even if the spike was unsuccessful. Spike results must be discussed within your team to agree on the next steps forward, i.e. accept the merge request and/or take on the new technology, or look for another solution (including, coming back to have a discussion with the PO or brainstorme the ideas on a drawing board).
-
-Approval
-This should include:
-why you need it, including the story number
-library version number
-a list of the tangible benefits of using this library, in comparison to other alternatives
-link to a research spike in your wiki
-report and link from your search regarding potential security threats, using below tools:
-nvd search
-security snyk
-security database
-A list of the risks of using this library and how you will mitigate these risks (e.g., onboarding time, security, re-engineering).
-Confirmation that the license for the external library allows for the commercialisation of the closed source (binary version) of the application you are creating. It is your responsibility to comply with any conditions of the license, for example, crediting the library in the readme file, or adding headers to source code files.
-If the teaching staff allows for the library to be used, it is your responsibility to manage these risks appropriately. It is very unlikely that the PO will approve stories to mitigate unintended consequences of using any external libraries.
-
----
-
 ## Should we use a CSS framework to simplify, streamline, and improve both the implementation of styling and visual quality of our application? (3 hours)
 
 ### Proposed third party library/package: **[Bootstrap](https://getbootstrap.com/)**
+
+Over 2 hours and 45 minutes, I added the CSS library Bootstrap into the project on a separate branch off of the dev branch. Including the functionality of Bootstrap was quite easy as it only required a CDN link to the CSS file to be put into our header fragment and another JavaScript CDN link added at the top of every body tag in our program (this can be changed in the future to only be injected once). After the CDN links are added, to include the styling in our web pages, Bootstrap defined class names are added to any elements we want to style.
+
+#### Pros
+- Enables consistent styling throughout the whole application as each component is limited to the styling which bootstrap provides
+- Bootstrap provides a multitude of detailed and easy to read [guides](https://getbootstrap.com/docs/5.3/getting-started/introduction/) on how to style components which makes it very easy to pick up and use
+- Styling new components is much faster as we don't have to write any new CSS
+- Bootstrap natively changes the size and layout of content based on the size of the screen so our application seamlessly transitions between mobile and desktop browsers
+- The styling which Bootstrap provides looks much better than the styling which we can produce on our own
+
+#### Cons
+- All currently styled content needs to have class names added/modified to fit Bootstrap's notation and class names
+- Some layouts of nested elements need to be refactored
