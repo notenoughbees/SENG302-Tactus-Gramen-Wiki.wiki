@@ -1,4 +1,4 @@
-## Should we use a CSS framework to simplify, streamline, and improve both the implementation of styling and visual quality of our application? (3 hours)
+## Should we use a CSS framework to simplify, streamline, and improve both the implementation of styling and visual quality of our application?
 
 ### Proposed third party library/package: **[Bootstrap](https://getbootstrap.com/)**
 
