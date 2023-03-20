@@ -5,13 +5,13 @@
 # Student Fact Sheets
 
 Angus: \
-Bede: \
+Bede: [Bede-fact-sheet](uploads/190d1bba7276df5ae0528d87498074bd/Bede-fact-sheet__1\_.docx)\
 Danielle: [danielle-fact-sheet](uploads/bab8af6dc716af990f48032ff073fc41/danielle-fact-sheet.docx)\
 Jackie: \
 Justin: \
 Nathan: \
 Priscilla: [priscilla-fact-sheet](uploads/07b671ca702b497aef82df180976f73e/priscilla_fact_sheet.docx)\
-Sofonias: 
+Sofonias:
 
 # Availability Timetable
 
