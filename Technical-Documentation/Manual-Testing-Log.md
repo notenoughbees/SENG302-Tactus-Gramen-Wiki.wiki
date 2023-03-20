@@ -1,1 +1,1 @@
-.
+[Manual testing spreadsheet](https://ucliveac-my.sharepoint.com/:x:/g/personal/jjo134_uclive_ac_nz/EQEFp2ka7tlHlch9FgvWv7sBpmPqgupst31SeybKaxuXwQ?e=Z4smuo)
