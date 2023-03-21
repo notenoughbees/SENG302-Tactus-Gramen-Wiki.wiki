@@ -8,7 +8,7 @@ Angus: [Angus_fact_sheet.docx](uploads/1b2f6c504ee019b0f3874e42c7130914/Angus_fa
 Bede: [Bede-fact-sheet](uploads/190d1bba7276df5ae0528d87498074bd/Bede-fact-sheet__1\_.docx)\
 Danielle: [danielle-fact-sheet](uploads/bab8af6dc716af990f48032ff073fc41/danielle-fact-sheet.docx)\
 Jackie: [Jackie-fact-sheet](uploads/064f866e5bf6dfef4bd6a398344b427b/Jackie-student-fact-sheet.pdf)\
-Justin: - [Justin-fact-sheet](uploads/2a41fbdfb717e0732179efff16992e0e/seng302-justinmeyers-jme196-fact-sheet.pdf)
+Justin: - [Justin-fact-sheet](uploads/2a41fbdfb717e0732179efff16992e0e/seng302-justinmeyers-jme196-fact-sheet.pdf)\
 Nathan: [Nathan-fact-sheet.pdf](uploads/f7e9d82cd7d8808e0b2397e2256a6939/seng302-student-fact-sheet.pdf)\
 Priscilla: [priscilla-fact-sheet](uploads/07b671ca702b497aef82df180976f73e/priscilla_fact_sheet.docx)\
 Sofonias:
