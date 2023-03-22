@@ -10,7 +10,12 @@ Bootstrap is the CSS framework we are using to style the application. Bootstrap 
 
 ### Bootstrap styled components
 #### Navigation bar
-The navigation bar uses Bootstrap's [Navbar](https://getbootstrap.com/docs/5.2/components/navbar/) styling guide in combination with [sticky-top](https://getbootstrap.com/docs/5.2/helpers/position/#sticky-top) to keep the navbar at the top of the page and custom css class `nav-color` to set the background colour of the nav bar to `--bs-teal`, a predefined colour from Bootstrap.
+The navigation bar uses Bootstrap's [Navbar](https://getbootstrap.com/docs/5.2/components/navbar/) styling guide in combination with [sticky-top](https://getbootstrap.com/docs/5.2/helpers/position/#sticky-top) to keep the navbar at the top of the page and custom css class `nav-color` to set the background colour of the nav bar to `--bs-teal`, a predefined colour from Bootstrap.\
+Individual links on the nav bar are wrapped as unordered list elements with the styling class `nav-item`.
 
 ### Custom styling
-jsdflsfj
+#### Profile images
+Profile images have three custom classes for styling based on whether the image is in the navbar, on a profile page, or in a list. (`profile-list-image`, `profile-page-image`, `profile-image-navbar`)
+
+#### Form inputs with type `number`
+By default, HTML inputs with type `number` include spinners (arrows for incrementing and decrementing the number value) on the right side of the box. Custom CSS is used site wide to override this property and disable it outright. If the spinner feature is ever required in an element, override `input::--webkit-outer-spin-button` and `input::--webkit-outer-spin-button`'s `-webkit-apperance` using `!important`.
