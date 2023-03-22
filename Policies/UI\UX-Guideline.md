@@ -9,6 +9,9 @@ Bootstrap is the CSS framework we are using to style the application. Bootstrap 
 - If/When using custom styling, a general idea of what is happening must be documented on this page see [Custom styling](#custom-styling).
 
 ### Bootstrap styled components
+#### General styling
+In general, all body content (excluding the navbar) needs to be wrapped in a `<div class="container"><div>` this is to ensure that bootstrap can dynamically scale and resize the content on the page based on certain screen widths to provide a screen-size responsive experience across mobile and desktop browsers.
+
 #### Navigation bar
 The navigation bar uses Bootstrap's [Navbar](https://getbootstrap.com/docs/5.2/components/navbar/) styling guide in combination with [sticky-top](https://getbootstrap.com/docs/5.2/helpers/position/#sticky-top) to keep the navbar at the top of the page and custom css class `nav-color` to set the background colour of the nav bar to `--bs-teal`, a predefined colour from Bootstrap.\
 Individual links on the nav bar are wrapped as unordered list elements with the styling class `nav-item`.
