@@ -12,6 +12,8 @@ Bootstrap is licenced under a MIT licence meaning that everyone is free to use a
 Over 2 hours and 45 minutes, I added the CSS library Bootstrap throughout the whole project on a separate branch off of the dev branch. The library was not limited to just the edit teams profile page in order to show the ease of use, quick implementation, and consistent styling which Bootstrap provides. Also, most of our pages have the same content injected into them so the styling is carried over e.g. the nav bar.\
 Including the functionality of Bootstrap was quite easy as it only required a CDN link to the CSS file to be put into our header fragment and another JavaScript CDN link added at the top of every body tag in our program (this can be changed in the future to only be injected once). After the CDN links are added, to include the styling in our web pages, Bootstrap defined class names are added to any elements we want to style.
 
+Edit: Instead of including a CDN link on every page of the website, we can instead use Gradle in combination of [webjars](https://www.webjars.org/) to manage our Bootstrap dependency.
+
 #### Pros
 - Enables consistent styling throughout the whole application as each component is limited to the styling which bootstrap provides
 - Bootstrap provides a multitude of detailed and easy to read [guides](https://getbootstrap.com/docs/5.3/getting-started/introduction/) on how to style components which makes it very easy to pick up and use
