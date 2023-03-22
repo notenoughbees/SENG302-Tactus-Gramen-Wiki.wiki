@@ -13,6 +13,10 @@ Bootstrap is the CSS framework we are using to style the application. Bootstrap 
 The navigation bar uses Bootstrap's [Navbar](https://getbootstrap.com/docs/5.2/components/navbar/) styling guide in combination with [sticky-top](https://getbootstrap.com/docs/5.2/helpers/position/#sticky-top) to keep the navbar at the top of the page and custom css class `nav-color` to set the background colour of the nav bar to `--bs-teal`, a predefined colour from Bootstrap.\
 Individual links on the nav bar are wrapped as unordered list elements with the styling class `nav-item`.
 
+#### Forms
+Form inputs themselves require the `form-control` class for styling. There is no requirement for the <form> element itself to have a styling class.
+Form validation messages/implementation can be found [here](https://getbootstrap.com/docs/5.2/forms/validation/). The most notable information from this resource, is that forms need a `novalidate` attribute added to the <form> tags to disable default client side html form validation (e.g. from `required` attributes). When a form is validated on the server side, if it is invalid then `.is-invalid` classes are added to the inputs which are invalid and `.is-valid` classes are added to to valid inputs using Thymeleaf.
+
 ### Custom styling
 #### Profile images
 Profile images have three custom classes for styling based on whether the image is in the navbar, on a profile page, or in a list. (`profile-list-image`, `profile-page-image`, `profile-image-navbar`)
