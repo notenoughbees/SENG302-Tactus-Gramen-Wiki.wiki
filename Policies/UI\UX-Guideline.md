@@ -19,8 +19,8 @@ The navigation bar uses Bootstrap's [Navbar](https://getbootstrap.com/docs/5.2/c
 Individual links on the nav bar are wrapped as unordered list elements with the styling class `nav-item`.
 
 #### Forms
-Form inputs themselves require the `form-control` class for styling. Labels for form inputs require the `form-label` class. There is no requirement for the <form> element itself to have a styling class. For an example, refer to the teamForm.html fragment.
-Form validation messages/implementation can be found [here](https://getbootstrap.com/docs/5.2/forms/validation/). The most notable information from this resource, is that forms need a `novalidate` attribute added to the <form> tags to disable default client side html form validation (e.g. from `required` attributes). When a form is validated on the server side, if it is invalid then `.is-invalid` classes are added to the inputs which are invalid and `.is-valid` classes are added to to valid inputs using Thymeleaf.
+Form inputs themselves require the `form-control` class for styling. Labels for form inputs require the `form-label` class. There is no requirement for the `<form>` element itself to have a styling class. For an example, refer to the teamForm.html fragment.
+Form validation messages/implementation can be found [here](https://getbootstrap.com/docs/5.2/forms/validation/). The most notable information from this resource, is that forms need a `novalidate` attribute added to the `<form>` tags to disable default client side html form validation (e.g. from `required` attributes). When a form is validated on the server side, if it is invalid then `.is-invalid` classes are added to the inputs which are invalid and `.is-valid` classes are added to to valid inputs using Thymeleaf.
 
 #### Tables
 Tables should use the styling outlined in [Bootstrap tables](https://getbootstrap.com/docs/5.2/content/tables/). Tables should be [borderless](https://getbootstrap.com/docs/5.2/content/tables/#tables-without-borders), [hoverable](https://getbootstrap.com/docs/5.2/content/tables/#hoverable-rows), and [striped](https://getbootstrap.com/docs/5.2/content/tables/#striped-rows).
