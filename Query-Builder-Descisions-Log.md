@@ -1,0 +1,1 @@
+How could we create a query system where where can pass in options and it creates a dynamic query based on those options.
