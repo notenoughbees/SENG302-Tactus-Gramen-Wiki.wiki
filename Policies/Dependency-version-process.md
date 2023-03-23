@@ -1,0 +1,5 @@
+As dependencies which we use get updates over time, whether that be major changes, bug fixes, or security updates, we require a policy/guideline/process to decide *if* and *when* we should upgrade to newer versions when they come out.
+
+## Updating process
+- At the start of each sprint, we can go through our dependencies (e.g. Bootstrap) and check their respective websites, documentation, or package managers to find and new versions of the software. If there is a new version, we will only update to newer minor and patch releases but not major releases in order to preserve backwards compatibility.
+- If any of the team members ever find out or are notified about an update in a dependency which is directly related to security, they must notify the team in slack where we can have a discussion to decide whether we should immediately upgrade to the newer version or wait until the next sprint.
