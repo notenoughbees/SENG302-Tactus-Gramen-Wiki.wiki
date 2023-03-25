@@ -4,7 +4,7 @@
 
 [Schema Documentation](Technical Documentation/Schema Documentation)
 
-[Email Spike Log](Technical Documentation/Email Spike Log)
+[Email API Spike Log](Technical Documentation/Email Spike Log)
 
 [Teams Location API Spike Log](Technical Documentation/Teams Location API Spike Log)
 
