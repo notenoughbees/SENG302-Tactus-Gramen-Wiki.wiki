@@ -1,6 +1,6 @@
 UML classes of the SearchService and SearchObject that are used to search and filter Entities:
 
-#### ![Blank_diagram\_-\_Page_2](uploads/7c3a3e65cc3b966d3edd781a24ebeb6c/Blank_diagram\_-\_Page_2.png)**SearchService**
+#### ![SearchService](uploads/7e2e8b0d1ed53b03baeb382e3710f7d2/SearchService.png)**SearchService**
 
 The SearchService will be the service the controllers use to create paginated pages to display to the user. The service can also be used to do searches on an entity.
 
