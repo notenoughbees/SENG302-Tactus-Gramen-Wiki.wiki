@@ -9,3 +9,5 @@
 [Teams Location API Spike Log](Technical Documentation/Teams Location API Spike Log)
 
 [CSS framework spike log](Technical Documentation/CSS framework spike log)
+
+[SearchService](Technical Documentation/SearchService)
