@@ -14,6 +14,8 @@ Our Task DoD is a list of conditions that must be met before a task can be marke
 
 #### Story DoD
 
+As with the Task DoD, our Story DoD is a list of conditions which must be met before a story can be marked 'Done'. Our Story DoD are:
+
 * Acceptance tests must pass before a story is marked as done.
 * Before a story is marked 'Done' on scrum board it must have been pushed to our dev branch.
 * dev branch must always be green (i.e. all tests pass, and the project can be built and run from dev at any time).
@@ -29,9 +31,9 @@ As with the Task and Story DoDs, our Sprint DoD is a list of conditions which mu
 * Data migration has been carried out (if needed).
 * The README and other documentation must be up to date.
 
-#### Yellow card policy
+## Yellow card policy
 
-###### Lateness
+##### Lateness
 
 1. If a member is late by over 5 minutes to stand-ups or 10 minutes to other sessions without letting the team (and PO if necessary) know, they will have to bring snacks to the next session. This is the first strike.
 2. After a second strike, another team member will be [randomly selected](https://wheelofnames.com/kcd-qpw) to talk to the problematic member and try to resolve the issue within the team.
@@ -41,17 +43,17 @@ All strikes will be documented within our wiki in a **journal of warnings**.
 
 Each strike expires after 3 consecutive formal sessions without receiving another strike.
 
-#### Decision-making Policy
+## Decision-making Policy
 
 If the team faces a disagreement regarding the project:
 
 1. Majority vote, on the case of a tie we go to the scrum master.
 
-#### Manual Testing Policy
+## Manual Testing Policy
 
 Must be added to the manual testing [excel sheet](https://ucliveac-my.sharepoint.com/:x:/g/personal/jjo134_uclive_ac_nz/EQEFp2ka7tlHlch9FgvWv7sBpmPqgupst31SeybKaxuXwQ?e=Ewk02D).
 
-#### Conventions & Standards
+## Conventions & Standards
 
 Our coding standards are:
 
