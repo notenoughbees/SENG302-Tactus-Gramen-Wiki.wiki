@@ -1,3 +1,2 @@
+# Welcome to the Team 600 wiki for the _Team Analytics Buddy_
 
-
-[Technical Documentation](https://eng-git.canterbury.ac.nz/seng302-2023/team-600/-/wikis/Technical-Documentation)
