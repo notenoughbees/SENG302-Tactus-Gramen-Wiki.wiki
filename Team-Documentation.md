@@ -13,7 +13,7 @@ Jackie: [Jackie-fact-sheet](uploads/064f866e5bf6dfef4bd6a398344b427b/Jackie-stud
 Justin: [Justin-fact-sheet](uploads/bc89d05b068668656a6af112781eb95e/seng302-justinmeyers-jme196-fact-sheet.pdf)\
 Nathan: [Nathan-fact-sheet.pdf](uploads/f7e9d82cd7d8808e0b2397e2256a6939/seng302-student-fact-sheet.pdf)\
 Priscilla: [priscilla-fact-sheet](uploads/07b671ca702b497aef82df180976f73e/priscilla_fact_sheet.docx)\
-Sofonias: [seng302-student-fact-sheet.pdf](uploads/143208c1e24a2c71aa2b3eb956a445ba/seng302-student-fact-sheet.pdf)
+Sofonias: [sofonias-student-fact-sheet](uploads/143208c1e24a2c71aa2b3eb956a445ba/seng302-student-fact-sheet.pdf)
 
 # Availability Timetable
 
