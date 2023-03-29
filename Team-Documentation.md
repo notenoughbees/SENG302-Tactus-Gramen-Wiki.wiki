@@ -1,6 +1,8 @@
 # Team Name
+We are team 600
 
 # Team Logo
+Coming...
 
 # Student Fact Sheets
 
@@ -21,7 +23,7 @@ Each person has their own calendar/colour. This link gives admin access to all c
 
 # Demo Slides
 
-Slides Template:
+Slides Template: [coming...]
 
 # Sprint Retrospectives
 
