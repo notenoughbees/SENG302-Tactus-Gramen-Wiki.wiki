@@ -22,8 +22,17 @@ https://teamup.com/ks1b8tf7qz9x8wwp86
 Each person has their own calendar/colour. This link gives admin access to all calendars, so everyone can edit anything.
 
 # Demo Slides
+| Presentation | Speakers |
+| ------ | ------ |
+| Template       | N/A       |
+| [Sprint 2](https://docs.google.com/presentation/d/1dir46jylccHjvp_1YmsiXOE3aYcV1Am_tQWMRUWyzuc/edit?pli=1#slide=id.g2099e7f31cb_4_418)       | Angus, Bede, Jackie, Priscilla, Sofonias       |
+| Sprint 3 | |
+| Sprint 4 | |
+| Sprint 5 | |
+| Sprint 6 | |
+| Sprint 7 | |
 
-Slides Template: [coming...]
+TODO: ADD SLIDES TEMPLATE
 
 # Sprint Retrospectives
 
