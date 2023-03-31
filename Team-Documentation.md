@@ -36,11 +36,4 @@ TODO: ADD SLIDES TEMPLATE
 
 # Sprint Retrospectives
 
-### Sprint 1
-
-**Action Items**
-
-1: Stick to a high-level overview of what we have done, what we will do, and what blockers we are facing during stand-ups. If we have a technical issue that should be discussed in-depth, it should be addressed after the stand-up. \
-2: If there is a significant technical decision to be made for a task (one that is beyond the scope of the story), this should be documented in the wiki before the task can be moved to the "Done" section. \
-3: The SMART framework should be adhered to when tasking user stories, breaking tasks into individual actions so that they cannot be broken down further.\
-4: Before moving on to another task, review any other tasks that are in the review section in your user story.
+Contained on [this](https://eng-git.canterbury.ac.nz/seng302-2023/team-600/-/wikis/Team-Documentation/Sprint-Retrospectives) page.
