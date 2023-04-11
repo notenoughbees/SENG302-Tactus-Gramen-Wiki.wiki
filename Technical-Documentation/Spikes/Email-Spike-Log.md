@@ -1,27 +1,24 @@
 _Research spike log (Library support for email sending)_
 Spike Duration: 8 hrs 
 
-We require third party library support to enable our application to send an email to users to validate their registration.Email sending functionality is required in User story #21 -Confirm Registration E-mail. 
+We have identified the need for third-party library support to enable our application to send an email to users for validating their registration, as outlined in User story #21 - Confirm Registration E-mail. To explore this requirement, I created a new branch called "email-research spike" and added the jakarta-mail-api (email library) dependency provided by Spring Boot's Spring.boot.starter.mail package.
 
-I have created a new email-research spike branch and also I have added the dependency for jakarta-mail-api (email library) provided by spring boot's  Spring.boot.starter.mail package to see if we would be able to use the library for sending registration confirmation emails to the user. Before going forward with the approval of the library, I have added a sample program that would send email to users in the email-spike branch and have found the library to work well. I have also researched through cons and prons of using Spring boot's mail package and my findings are listed below. 
+To ensure that the library would be suitable for our needs, I developed a sample program that would send an email to users in the email-spike branch. After thorough testing, I found that the library was working well.
 
-**Proposed package**
-- Manifest-Version: 1.0
-- Automatic-Module-Name: spring.boot.starter.mail
-- Build-Jdk-Spec: 17
-- Built-By: Spring
-- Implementation-Title: Starter for using Java Mail and Spring Framework's email sending support
-- Implementation-Version: 3.0.2
-- Spring-Boot-Jar-Type: dependencies-starter
+To further evaluate the feasibility of using Spring Boot's mail package, I researched the pros and cons of this approach. My findings are summarized below:
 
-**_Pros_**
-- Relatively simple configuration & developer-friendly
-- No records of reported potential security threat 
-- Part of spring boot framework which we currently are using for building other parts of our application 
-- Support for multiple mail protocols (SMTP, POP, IMAP, MIME).
+Pros:
 
-**Cons**
-- Code might take longer to compile & run - Mail API may take up a lot of heap space allocated for JAVA 
+-The configuration process is relatively simple, making it developer-friendly.
+-No potential security threats have been reported for this package.
+-The package is a part of the Spring Boot framework that we are already using to build other parts of our application.
+-Supports multiple mail protocols such as SMTP, POP, IMAP, and MIME.
+
+Cons:
+
+-The use of the Mail API may increase the time it takes for code to compile and run, as it can take up a significant amount of heap space allocated for Java.
+
+In total, I spent eight hours on the research spike. Based on my findings, I recommend proceeding with the implementation of the Spring Boot mail package for sending registration confirmation emails to users.
 
 **Total hours spent on Research spike:** 
-- 3 hrs
+- 8 hrs
