@@ -12,6 +12,7 @@ Pros:
 -The configuration process is relatively simple, making it developer-friendly.
 -No potential security threats have been reported for this package.
 -The package is a part of the Spring Boot framework that we are already using to build other parts of our application.
+
 -Supports multiple mail protocols such as SMTP, POP, IMAP, and MIME.
 
 Cons:
