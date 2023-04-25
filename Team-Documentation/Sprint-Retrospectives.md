@@ -17,6 +17,6 @@
 
 1: The SMART framework should be adhered to when tasking user stories, breaking tasks into individual actions so that they cannot be broken down any further. \
 Person responsible for writing SMART acronym: Danielle \
-2: The last person to work on a task in a story is respomsible for manual testing of all ACs for the story. \
+2: The last person to work on a task in a story is responsible for manual testing of all ACs for the story. \
 3: Review our action items a team after every standup. \
 Person responsible: Angus
