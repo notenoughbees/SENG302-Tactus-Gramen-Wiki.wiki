@@ -11,8 +11,12 @@
 
 
 ### Sprint 2
+![img_3355](uploads/246abc62ce60b2a4790174a27b113ac8/img_3355.jpg)
 
 **Action Items**
-1: TODO
-2: TODO
-3: TODO
+
+1: The SMART framework should be adhered to when tasking user stories, breaking tasks into individual actions so that they cannot be broken down any further. \
+Person responsible for writing SMART acronym: Danielle \
+2: The last person to work on a task in a story is respomsible for manual testing of all ACs for the story. \
+3: Review our action items a team after every standup. \
+Person responsible: Angus
