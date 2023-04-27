@@ -9,6 +9,7 @@ The variables should be assigned values in the same format as shown in the below
 
 Step 3: Get EnvFile plugin 
 Go to Settings (ctrl + shift + s) and select 'Plugins'. Search for 'EnvFile' in the Marketplace and install the plugin. Note restarting IntelliJ is required. 
+
 ![image](uploads/e579e0e2b08b6ff74a6c2fc84873fbb5/image.png)
 
 Step 4: Configure run settings so environmental variables are used
