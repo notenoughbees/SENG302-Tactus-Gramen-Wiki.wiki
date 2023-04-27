@@ -1,4 +1,4 @@
-When running the application on local-host you will need to set up environmental variables. This is guide on how to setup these environmental variables in IntelliJ by editing the run configuration. 
+When running the application on local-host you will need to set up environmental variables. This is a guide on how to setup these environmental variables in IntelliJ by editing the run configuration. 
 
 Step 1: Create a .env file at the root directory. 
 The configuration requires a .env file to read the variables from. By creating the .env file at the root directory, all other files will have access to the variable.
@@ -8,7 +8,7 @@ The variables should be assigned values in the same format as shown in the below
 ![image](uploads/ef26d4b316b66eea48e9163c9de423cb/image.png)
 
 Step 3: Get EnvFile plugin 
-Go to Settings (ctrl + shift + s) and select 'Plugins'. Search for 'EnvFile' in the Marketplace and install the plugin. Note restarting IntelliJ is required. 
+Go to Settings (ctrl + alt + s) and select 'Plugins'. Search for 'EnvFile' in the Marketplace and install the plugin. Note restarting IntelliJ is required. 
 
 ![image](uploads/e579e0e2b08b6ff74a6c2fc84873fbb5/image.png)
 
