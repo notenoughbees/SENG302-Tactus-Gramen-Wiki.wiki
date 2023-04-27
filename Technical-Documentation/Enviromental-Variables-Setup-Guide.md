@@ -1,6 +1,6 @@
 When running the application on local-host you will need to set up environmental variables. This is a guide on how to setup these environmental variables in IntelliJ by editing the run configuration. 
 
-**NOTE ./gradlew bootRun will not work with this method.**
+**NOTE ./gradlew bootRun will not work with this method. The app will need to be run through TabApplication**
 
 ## Step 1: Create a .env file at the root directory.
 The configuration requires a .env file to read the variables from. By creating the .env file at the root directory, all other files will have access to the variable.
