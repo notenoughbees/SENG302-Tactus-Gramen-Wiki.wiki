@@ -1,17 +1,31 @@
-[Design Decisions Log](Technical Documentation/Design Decisions Log)
+#### Design Decisions Log
 
-[Manual Testing Log](Technical Documentation/Manual Testing Log)
+[Create Activity Form Wireframe](Technical Documentation/Design Decisions Log/Create Activity Form Wireframe)
 
-[Schema Documentation](Technical Documentation/Schema Documentation)
+[Search Team Filter Wireframe](Technical Documentation/Design Decisions Log/Search Team Filter Wireframe)
 
-[SearchService](Technical Documentation/SearchService)
+[Sports Interests on 'edit profile' Wireframe](Technical Documentation/Design Decisions Log/Sports Interests on 'edit profile' Wireframe)
+
+[Team Profile Wireframe](Technical Documentation/Design Decisions Log/Team Profile Wireframe)
 
 
-
-##### Spikes
+#### Spikes
 
 [Email API Spike Log](Technical Documentation/Spikes/Email Spike Log)
 
 [Teams Location API Spike Log](Technical Documentation/Spikes/Teams Location API Spike Log)
 
 [CSS framework spike log](Technical Documentation/Spikes/CSS framework spike log)
+
+
+#### General / Other
+
+[Environmental Variables Setup Guide](Technical Documentation/Environmental Variables Setup Guide)
+
+[Manual Testing Log](Technical Documentation/Manual Testing Log)
+
+[Query Builder Decisions Log](Technical Documentation/Query Builder Decisions Log)
+
+[Schema Documentation](Technical Documentation/Schema Documentation)
+
+[SearchService](Technical Documentation/SearchService)
