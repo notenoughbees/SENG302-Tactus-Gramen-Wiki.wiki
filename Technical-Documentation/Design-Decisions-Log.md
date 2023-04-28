@@ -8,3 +8,5 @@ Log for t<span dir="">echnical decision that will impact the architecture of the
 [Sports Interests on 'edit profile' Wireframe](Technical Documentation/Design Decisions Log/Sports Interests on 'edit profile' Wireframe)
 
 [Team Profile Wireframe](Technical Documentation/Design Decisions Log/Team Profile Wireframe)
+
+[View Activities Wireframe](Technical Documentation/Design Decisions Log/View Activities Page Wireframe)
