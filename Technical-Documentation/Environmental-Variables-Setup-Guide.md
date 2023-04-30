@@ -26,7 +26,7 @@ The variables should be assigned values in the same format as shown in the below
 
 Now when using the run icon in the top right of the IDE your environmental variables should be used.
 
-### Environment variables for running Gradle tests in Intellij
+## Environment variables for running Gradle tests in Intellij
 If you are having problems with running (gradle) tests (unit, integration, e2e) using intellij but they run fine in command line (assuming you have exported the environemnt variables) and running the main application works:
 1. Go to `Run` at the top left of the screen
 2. Go to `Edit Configurations...`
