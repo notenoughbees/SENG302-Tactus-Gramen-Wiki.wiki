@@ -34,5 +34,5 @@ If you are having problems with running (gradle) tests (unit, integration, e2e) 
 4. Click on whichever configuration you are trying to run for your tests
 5. Check the `Enable EnvFile` check box (As mentioned above)
 6. Within the sub boxes, check the `Enable experimental integrations (e.g. Gradle) - may break any time!` checkbox
-Make sure that you have added your .env file and enabled it as mentioned above.
+7. Make sure that you have added your .env file and enabled it as mentioned above.
 ![image](uploads/3c5e16ad2af86c9c488ce3ff5e515e67/image.png)
