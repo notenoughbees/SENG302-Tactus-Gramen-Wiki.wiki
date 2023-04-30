@@ -8,6 +8,7 @@
 
 [Team Profile Wireframe](Technical Documentation/Design Decisions Log/Team Profile Wireframe)
 
+[View Activities Page Wireframe](Technical Documentation/Design Decisions Log/View Activities Page Wireframe)
 
 #### Spikes
 
