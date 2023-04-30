@@ -17,8 +17,22 @@ The variables should be assigned values in the same format as shown in the below
 ![image](uploads/af2d9bca1d90417847d94f37b67436cc/image.png)
 
 ## Step 4: Configure run settings so environmental variables are used
-Click on the dropdown box 'TabApplication' in the top right of IntelliJ. Click on 'Edit Configuration'. Check the 'Enable EnvFile' box. Below this checkbox click on the '+' in the top left corner of the table. Click '.env file' and select the .env file from earlier. Make sure to apply these changes and press OK. \
+1. Click on the dropdown box 'TabApplication' in the top right of IntelliJ.
+2. Click on 'Edit Configuration'.
+3. Check the 'Enable EnvFile' box.
+4. Below the 'Enable EnvFile' box click on the '+' in the top left corner of the table. Click '.env file' and select the .env file from earlier. Make sure to apply these changes and press OK. \
 ![image](uploads/bd1d744dd624f7d0ca2120d3c37f4cab/image.png)
 ![image](uploads/716157d23e36ee66b3d2a744c19f10b5/image.png)
 
-Now when using the run icon in the top right of the IDE your environmental variables should be used. 
+Now when using the run icon in the top right of the IDE your environmental variables should be used.
+
+### Environment variables for running Gradle tests in Intellij
+If you are having problems with running (gradle) tests (unit, integration, e2e) using intellij but they run fine in command line (assuming you have exported the environemnt variables) and running the main application works:
+1. Go to `Run` at the top left of the screen
+2. Go to `Edit Configurations...`
+3. Click the dropdown for `Gradle`
+4. Click on whichever configuration you are trying to run for your tests
+5. Check the `Enable EnvFile` check box (As mentioned above)
+6. Within the sub boxes, check the `Enable experimental integrations (e.g. Gradle) - may break any time!` checkbox
+Make sure that you have added your .env file and enabled it as mentioned above.
+![image](uploads/3c5e16ad2af86c9c488ce3ff5e515e67/image.png)
