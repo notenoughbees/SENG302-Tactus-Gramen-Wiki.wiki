@@ -18,7 +18,6 @@
 
 [CSS framework spike log](Technical Documentation/Spikes/CSS framework spike log)
 
-[View Activities Page Wireframe](Technical Documentation/Design Decisions Log/View Activities Page Wireframe)
 
 #### General / Other
 
