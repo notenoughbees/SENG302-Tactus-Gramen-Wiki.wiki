@@ -2,6 +2,8 @@
 
 [Create Activity Form Wireframe](Technical%20Documentation/Design%20Decisions%20Log/Create%20Activity%20Form%20Wireframe)
 
+[Login form Wireframe](Technical Documentation/Design Decisions Log/Login form Wireframe)
+
 [Search Team Filter Wireframe](Technical%20Documentation/Design%20Decisions%20Log/Search%20Team%20Filter%20Wireframe)
 
 [Sports Interests on 'edit profile' Wireframe](Technical%20Documentation/Design%20Decisions%20Log/Sports%20Interests%20on%20'edit%20profile'%20Wireframe)
@@ -9,8 +11,6 @@
 [Team Profile Wireframe](Technical%20Documentation/Design%20Decisions%20Log/Team%20Profile%20Wireframe)
 
 [View Activities Page Wireframe](Technical%20Documentation/Design%20Decisions%20Log/View%20Activities%20Page%20Wireframe) 
-
-[View Login form wire frame](Technical%20Documentation/Design%20Decisions%20Log/View%20Log%20in%20form%20wire%20frame)
 
 #### Spikes
 
