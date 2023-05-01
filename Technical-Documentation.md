@@ -1,34 +1,33 @@
 #### Design Decisions Log
 
-[Create Activity Form Wireframe](Technical Documentation/Design Decisions Log/Create Activity Form Wireframe)
+[Create Activity Form Wireframe](Technical%20Documentation/Design%20Decisions%20Log/Create%20Activity%20Form%20Wireframe)
 
-[Search Team Filter Wireframe](Technical Documentation/Design Decisions Log/Search Team Filter Wireframe)
+[Search Team Filter Wireframe](Technical%20Documentation/Design%20Decisions%20Log/Search%20Team%20Filter%20Wireframe)
 
-[Sports Interests on 'edit profile' Wireframe](Technical Documentation/Design Decisions Log/Sports Interests on 'edit profile' Wireframe)
+[Sports Interests on 'edit profile' Wireframe](Technical%20Documentation/Design%20Decisions%20Log/Sports%20Interests%20on%20'edit%20profile'%20Wireframe)
 
-[Team Profile Wireframe](Technical Documentation/Design Decisions Log/Team Profile Wireframe)
+[Team Profile Wireframe](Technical%20Documentation/Design%20Decisions%20Log/Team%20Profile%20Wireframe)
 
-[View Activities Page Wireframe](Technical Documentation/Design Decisions Log/View Activities Page Wireframe)
-[View Log in form wire frame](Technical Documentation/Design Decisions Log/View Log in form wire frame)
+[View Activities Page Wireframe](Technical%20Documentation/Design%20Decisions%20Log/View%20Activities%20Page%20Wireframe) 
+
+[View Login form wire frame](Technical%20Documentation/Design%20Decisions%20Log/View%20Log%20in%20form%20wire%20frame)
 
 #### Spikes
 
-[Email API Spike Log](Technical Documentation/Spikes/Email Spike Log)
+[Email API Spike Log](Technical%20Documentation/Spikes/Email%20Spike%20Log)
 
-[Teams Location API Spike Log](Technical Documentation/Spikes/Teams Location API Spike Log)
+[Teams Location API Spike Log](Technical%20Documentation/Spikes/Teams%20Location%20API%20Spike%20Log)
 
-[CSS framework spike log](Technical Documentation/Spikes/CSS framework spike log)
-
+[CSS framework spike log](Technical%20Documentation/Spikes/CSS%20framework%20spike%20log)
 
 #### General / Other
 
-[Environmental Variables Setup Guide](Technical Documentation/Environmental Variables Setup Guide)
+[Environmental Variables Setup Guide](Technical%20Documentation/Environmental%20Variables%20Setup%20Guide)
 
-[Manual Testing Log](Technical Documentation/Manual Testing Log)
+[Manual Testing Log](Technical%20Documentation/Manual%20Testing%20Log)
 
-[Query Builder Decisions Log](Technical Documentation/Query Builder Decisions Log)
+[Query Builder Decisions Log](Technical%20Documentation/Query%20Builder%20Decisions%20Log)
 
-[Schema Documentation](Technical Documentation/Schema Documentation)
+[Schema Documentation](Technical%20Documentation/Schema%20Documentation)
 
-[SearchService](Technical Documentation/SearchService)
-
+[SearchService](Technical%20Documentation/SearchService)
