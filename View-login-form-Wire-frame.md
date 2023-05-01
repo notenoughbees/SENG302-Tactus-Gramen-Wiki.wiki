@@ -1,1 +1,0 @@
-![Login_form](uploads/cb7754f35b2cf7c870a76092a8b47441/Login_form.png)
