@@ -1,3 +1,3 @@
 The basic structure for form validation is laid out below
 ![FormValidationUML.svg](uploads/7d2742a313793950b445fc81b580d648/FormValidationUML.svg)
-
+In essence, each concrete form subclasses `AbstractForm` and implements one or many `FormFieldInterface(s)`. Each interface enforces the getter and setter methods of a subset of all the values from all the forms related to an aspect/model of our system. Each interface cannot contain any methods from another interface. If this is ever a case, then that means the overlapping getters and setters can be turned into a new interface. In other words, the intersection of all getters and setters for a given aspect/model of our system should result in an empty set.
