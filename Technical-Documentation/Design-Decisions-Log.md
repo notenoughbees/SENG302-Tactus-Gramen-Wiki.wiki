@@ -1,4 +1,4 @@
-Log for t<span dir="">echnical decision that will impact the architecture of the project (e.g. third party libraries used, database design, patterns implemented, UI/UX design and similar)</span>
+Log for technical decisions that will impact the architecture of the project (e.g. third party libraries used, database design, patterns implemented, UI/UX design and similar)</span>
 
 
 [Create Activity Form Wireframe](Technical Documentation/Design Decisions Log/Create Activity Form Wireframe)
@@ -10,5 +10,7 @@ Log for t<span dir="">echnical decision that will impact the architecture of the
 [Sports Interests on 'edit profile' Wireframe](Technical Documentation/Design Decisions Log/Sports Interests on 'edit profile' Wireframe)
 
 [Team Profile Wireframe](Technical Documentation/Design Decisions Log/Team Profile Wireframe)
+
+[Team Profile: View Team Activities Wireframe](Technical Documentation/Design Decisions Log/Team Profile: View Team Activities Wireframe)
 
 [View Activities Wireframe](Technical Documentation/Design Decisions Log/View Activities Page Wireframe)
