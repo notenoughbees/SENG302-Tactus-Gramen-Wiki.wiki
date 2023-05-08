@@ -10,6 +10,8 @@
 
 [Team Profile Wireframe](Technical%20Documentation/Design%20Decisions%20Log/Team%20Profile%20Wireframe)
 
+[Team Profile: View Team Activities Wireframe](Technical Documentation/Design Decisions Log/Team Profile: View Team Activities Wireframe)
+
 [View Activities Page Wireframe](Technical%20Documentation/Design%20Decisions%20Log/View%20Activities%20Page%20Wireframe) 
 
 [Form validation](Technical%20Documentation/Design%20Decisions%20Log/Form%20Validation)
