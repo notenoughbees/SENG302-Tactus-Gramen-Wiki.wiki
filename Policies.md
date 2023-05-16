@@ -26,10 +26,12 @@ As with the Task DoD, our Story DoD is a list of conditions which must be met be
 
 As with the Task and Story DoDs, our Sprint DoD is a list of conditions which must be met before a sprint can be marked 'Done'. Our Sprint DoD are:
 
-* The sprint must be [correctly tagged](https://scrumboard.csse.canterbury.ac.nz/student-guide/assessment-sprint-deliverables#sprint-deliverables).
-* Final commit must be pushed and merged onto the main branch.
+* The README, user manual, wiki and other documentation are up to date. (For example, the user manual covers all new features, all pages on the wiki are linked to)
+* Last sprint's feedback has been implemented as needed. (For example, all failing stories have been addressed, but non-urgent suggestions don't necessarily have to be implemented by the end of the sprint)
 * Data migration has been carried out (if needed).
-* The README and other documentation must be up to date.
+* Final commit is pushed and merged onto the main branch.
+* The sprint is [correctly tagged](https://scrumboard.csse.canterbury.ac.nz/student-guide/assessment-sprint-deliverables#sprint-deliverables).
+
 
 ## Yellow card policy
 
