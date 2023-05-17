@@ -1,6 +1,8 @@
 #### Design Decisions Log
 
-[Create Activity Form Wireframe](Technical%20Documentation/Design%20Decisions%20Log/Create%20Activity%20Form%20Wireframe)
+[Create Activity Form Wireframe](Technical Documentation/Design Decisions Log/Create Activity Form Wireframe)
+
+[Email Wireframe](Technical Documentation/Design Decisions Log/Email Wireframe)
 
 [Login form Wireframe](Technical Documentation/Design Decisions Log/Login form Wireframe)
 
