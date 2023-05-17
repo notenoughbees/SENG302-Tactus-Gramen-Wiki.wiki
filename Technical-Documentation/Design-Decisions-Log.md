@@ -3,6 +3,9 @@ Log for technical decisions that will impact the architecture of the project (e.
 
 [Create Activity Form Wireframe](Technical Documentation/Design Decisions Log/Create Activity Form Wireframe)
 
+[Email Wireframe](Technical Documentation/Design Decisions Log/Email Wireframe)
+
+
 [Login form Wireframe](Technical Documentation/Design Decisions Log/Login form Wireframe)
 
 [Search Team Filter Wireframe](Technical Documentation/Design Decisions Log/Search Team Filter Wireframe)
