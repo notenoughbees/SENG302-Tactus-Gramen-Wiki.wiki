@@ -17,3 +17,5 @@ Log for technical decisions that will impact the architecture of the project (e.
 [Team Profile: View Team Activities Wireframe](Technical Documentation/Design Decisions Log/Team Profile: View Team Activities Wireframe)
 
 [View Activities Wireframe](Technical Documentation/Design Decisions Log/View Activities Page Wireframe)
+
+[Form validation](Technical%20Documentation/Design%20Decisions%20Log/Form%20Validation)
