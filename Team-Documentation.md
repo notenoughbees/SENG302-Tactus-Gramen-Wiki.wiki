@@ -24,15 +24,13 @@ Each person has their own calendar/colour. This link gives admin access to all c
 # Demo Slides
 | Presentation | Speakers |
 | ------ | ------ |
-| Template       | N/A       |
+| [Template       ](https://docs.google.com/presentation/d/12e-9Nk0FDOElALhMaXbt1bz-t-4mwh9JqOLng8O1stA/edit?usp=sharing)| N/A       |
 | [Sprint 2](https://docs.google.com/presentation/d/1dir46jylccHjvp_1YmsiXOE3aYcV1Am_tQWMRUWyzuc/edit?pli=1#slide=id.g2099e7f31cb_4_418)       | Angus, Bede, Jackie, Priscilla, Sofonias       |
 | Sprint 3 | |
 | Sprint 4 | |
 | Sprint 5 | |
 | Sprint 6 | |
 | Sprint 7 | |
-
-TODO: ADD SLIDES TEMPLATE
 
 # Sprint Retrospectives
 
