@@ -26,7 +26,7 @@ Each person has their own calendar/colour. This link gives admin access to all c
 | ------ | ------ |
 | [Template       ](https://docs.google.com/presentation/d/12e-9Nk0FDOElALhMaXbt1bz-t-4mwh9JqOLng8O1stA/edit?usp=sharing)| N/A       |
 | [Sprint 2](https://docs.google.com/presentation/d/1dir46jylccHjvp_1YmsiXOE3aYcV1Am_tQWMRUWyzuc/edit?pli=1#slide=id.g2099e7f31cb_4_418)       | Angus, Bede, Jackie, Priscilla, Sofonias       |
-| [Sprint 3](https://docs.google.com/presentation/d/1cDdXACg_WJh0iq-sVtLmNtSBh5O1a6UVn29P0OEtI9s/edit?usp=sharing) | |
+| [Sprint 3](https://docs.google.com/presentation/d/1cDdXACg_WJh0iq-sVtLmNtSBh5O1a6UVn29P0OEtI9s/edit?usp=sharing) | Bede, Danielle, Justin, Nathan, Priscilla |
 | Sprint 4 | |
 | Sprint 5 | |
 | Sprint 6 | |
