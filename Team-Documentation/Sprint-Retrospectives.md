@@ -20,3 +20,14 @@ Person responsible for writing SMART acronym: Danielle \
 2: The last person to work on a task in a story is responsible for manual testing of all ACs for the story. \
 3: Review our action items as a team after every standup. \
 Person responsible: Angus
+
+
+### Sprint 3
+![IMG_20230519_1522202](uploads/6d3a383b636a09ad73aa1d86d75920b7/IMG_20230519_1522202.jpg)
+
+**Action Items**
+1:
+2:
+3:
+4:
+
