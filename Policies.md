@@ -10,6 +10,7 @@ Our Task DoD is a list of conditions that must be met before a task can be marke
 * Docstrings must be added to all public methods and Javadoc can build without warning.
 * Independently-written code must pass a code review.
 * On the merge request page, make sure 'delete branch after merge' is checked unless you're merging the dev branch.
+* Sonarqube should have a coverage of over 80% for any new code.
 
 
 #### Story DoD
