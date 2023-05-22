@@ -28,6 +28,5 @@ Person responsible: Angus
 **Action Items**\
 1: The team will do a team bonding activity outside of SENG302 during sprint 4.\
 2: TDD will be trialed during week 12 of semester 1. 26/05 to 05/06. We will compare the testing coverage (%) and quality against the previous sprints to see how this affected development.\
-3: \
-4: The first release for the sprint must be before the Monday it is due.\
+3: The first release for the sprint must be before the Monday it is due
 
