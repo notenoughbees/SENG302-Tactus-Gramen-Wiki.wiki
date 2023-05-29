@@ -5,3 +5,4 @@ For testing TAB, we have created many users, teams, sports and other data. To us
 | JimThomen0@gmail.com       | 123456789        |
 | TomSmith1@gmail.com       | 123456789         |
 | GeorgeKners2@gmail.com       | 123456789         |
+| julie@tab.com | 123456789 |
