@@ -1,6 +1,6 @@
 Log for technical decisions that will impact the architecture of the project (e.g. third party libraries used, database design, patterns implemented, UI/UX design and similar)</span>
 
-[Add Activity Statistic Wireframe](Technical Documentation/Design Decisions Log/Add Activity Statistic Wireframe)
+[Add Activity Statistic Wireframe](Technical Documentation/Design Decisions Log/'Add Activity Statistic' Wireframe)
 
 [Create Activity Form Wireframe](Technical Documentation/Design Decisions Log/Create Activity Form Wireframe)
 
