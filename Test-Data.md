@@ -2,5 +2,6 @@ For testing TAB, we have created many users, teams, sports and other data. To us
 
 | Email | Password |
 | ------ | ------ |
-| JimThomen@gmail.com       | 123456789        |
-| TomSmith@gmail.com       | 123456789         |
+| JimThomen0@gmail.com       | 123456789        |
+| TomSmith1@gmail.com       | 123456789         |
+| GeorgeKners2@gmail.com       | 123456789         |
