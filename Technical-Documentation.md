@@ -1,6 +1,6 @@
 #### Design Decisions Log
 
-[Add Activity Statistic Wireframe](Technical Documentation/Design Decisions Log/Add Activity Statistic Wireframe)
+[Add Activity Statistic Wireframe](Technical Documentation/Design Decisions Log/'Add Activity Statistic' Wireframe)
 
 [Create Activity Form Wireframe](Technical Documentation/Design Decisions Log/Create Activity Form Wireframe)
 
