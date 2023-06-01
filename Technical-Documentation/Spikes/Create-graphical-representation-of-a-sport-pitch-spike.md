@@ -4,9 +4,11 @@ For U32 we are required to have a graphical representation of a sport pitch when
 - The type/format of the formation to store in the database so the formation can be recreated when saved
 
 To explore this I started looking at HTML canvas which another team member has suggested when we were thinking about this task during the previous sprint. HTML canvas uses JavaScript to draw lines, shapes, text and more on to a dedicated canvas element. For example you could start a specific point (eg. (120,240)) inside the canvas and then draw a line to a different point (eg. (200,340)). Using HTML canvas could allow us to draw the pitches on canvas client side.
+
 Pros:
 - Easy to define where to start and finish drawings/shapes
 - Can save results of canvas as .png or .jpg
+
 Cons:
 - Resolution dependent: Canvas may become blurry if the size is changed
 
