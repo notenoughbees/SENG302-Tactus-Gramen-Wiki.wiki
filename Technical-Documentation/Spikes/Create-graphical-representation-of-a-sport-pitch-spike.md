@@ -11,6 +11,7 @@ Pros:
 
 Cons:
 - Resolution dependent: Canvas may become blurry if the size is changed
+- Not very easy to scale if the user is on mobile/smaller screen.
 
 In terms of adding a player where the user clicks this was found to be relatively simple with JavaScript and can also be done by clicking on any type of HTML element and not just a canvas. You can find the dimensions of the element the clickable element using the getBoundingClientRect() method and then for example to find the x co-ordinate where the user clicked you use the click event with its clientX attribute and subtract the rectangles left attribute. To add a player where the user clicked you can just use JavaScript to create the player element and then add styles to position it in the correct place using the values found previously.
 This is also very similar for the case of adding an "x" button to remove the player. The button can be created using JavaScript and then positioned correctly with styles.
