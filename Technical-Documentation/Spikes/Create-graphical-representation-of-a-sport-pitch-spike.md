@@ -19,7 +19,7 @@ This is also very similar for the case of adding an "x" button to remove the pla
 After realising you didn't need a canvas to be able to click on and add a player icon to it. I started looking into making images clickable on the screen to be able to add players to it. The idea would be to just store images of the sport pitches and display those instead of drawing them with canvas. This was found to have worked just the same as using the canvas with the ability for the player icon and remove button appearing just the same with the canvas. Since the image of the sport pitch wont change this seems like a good solution as we can just get the stored pitch image and display it easily.
 
 Using images Pros:
-- Can just use a single <img> html element to display the whole pitch
+- Can just use a single img html element to display the whole pitch
 - Reduces the computation of drawing the sport pitch every time the page loads
 - Easy to re use the images
 
