@@ -1,15 +1,16 @@
-Spike Duration: Combined effort of 6 hrs (3h each)
-We have found the need to include a third-party library, Chart.js, to implement data visualisation in our application. To implement this, we create a JS file for the chart, and a response body GET method to retrieve the data from the backend. Therefore, we pass data from the server and handle visualisation on the client-side. The dependency is implemented through gradle integration with the latest webjar obtained from https://mvnrepository.com/artifact/org.webjars/chartjs. 
-Proposed package
-	Name: Chart.js
-	Version 4.1.2
-Pros
-	Large community that maintains this open source library and thorough			documentation.
-	Library has plenty of extensions to handle custom graph types.
-	MIT License gives us free access to use and modify the library.
-	Easy interface for us to develop on.
-Cons
-	May require some onboarding time for team members who are not familiar with the library. 
-	Does not have direct integration with Spring MVC or Thymeleaf, however it is still straightforward to implement as a separate JS file and utilising GET requests.
-Total hours spent on Research spike:
+- Spike Duration: Combined effort of 6 hrs (3h each)
+- We have found the need to include a third-party library, Chart.js, to implement data visualisation in our application. To implement this, we create a JS file for the chart, and a response body GET method to retrieve the data from the backend. Therefore, we pass data from the server and handle visualisation on the client-side. The dependency is implemented through gradle integration with the latest webjar obtained from https://mvnrepository.com/artifact/org.webjars/chartjs. 
+- Proposed package
+	- Name: Chart.js
+	- Version 4.1.2
+- Pros
+	- Large community that maintains this open source library and thorough			documentation.
+	- Library has plenty of extensions to handle custom graph types.
+	- MIT License gives us free access to use and modify the library.
+	- Easy interface for us to develop on.
+- Cons
+	- May require some onboarding time for team members who are not familiar with the library. 
+	- Does not have direct integration with Spring MVC or Thymeleaf, however it is still straightforward to implement as a separate JS file and utilising GET requests.
+
+- Total hours spent on Research spike:
 	6 hrs
