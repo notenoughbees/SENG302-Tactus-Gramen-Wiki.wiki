@@ -1,0 +1,15 @@
+Initial designs for displaying individual activity statistics.\
+![Activity_Individual_Statistics_Non-game-friendly](uploads/58bcfc6af9810a1eeaab199ef95090db/Activity_Individual_Statistics_Non-game-friendly.png)\
+Because the currently activity card is so big on the view activity page I believe it should be shortened to what has been done in the wireframe. This would probably replace the Card-header section in the current view page.\
+![image](uploads/11739804e03fcc1c3dc89406098a1143/image.png)\
+For game and friendlies it would be a bit more complicated.
+![Activity_Individual_Statistics](uploads/13fcc1a0e0e429ab4eaf9da143e20d60/Activity_Individual_Statistics.png)\
+A possible feature of the substitutions could be when clicking on a substitution it displays the lineup with what the current one would have been with the substitution. E.g.\
+![State1](uploads/8ef8fb95329ba601423bc3e5bab64856/State1.png)\
+Initial lineup and then you click on substitution 5->1 at 10 minutes\
+![State2](uploads/93b1e83d60c43cab0736bbd21b347486/State2.png)
+The current clicked on substitution could be highlighted to show whats being viewed. See 5 and 1 have swapped places. Then clicking on 1->3 at 16 minutes.\
+![State3](uploads/0f6f2cd1a66d686b0b84c4aa01b8ff07/State3.png\
+This would allow for easy visualization of what has happened during what time of the game.
+
+Thoughts and ideas would be greatly appreciated.
