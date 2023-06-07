@@ -5,7 +5,7 @@ Because the currently activity card is so big on the view activity page I believ
 For game and friendlies it would be a bit more complicated.
 ![Activity_Individual_Statistics](uploads/13fcc1a0e0e429ab4eaf9da143e20d60/Activity_Individual_Statistics.png)\
 Upon hovering (or clicking) a possible view for what the showing of points could look like.\
-![Activity_Individual_Statistics_-_Page_3](uploads/9a17ce3015a6ea334cfdd7889495ae06/Activity_Individual_Statistics_-_Page_3.png)\
+![HoverPlayerPoints](uploads/58c45bc988b23ade67c00d27209a2299/HoverPlayerPoints.png)\
 A possible feature of the substitutions could be when clicking on a substitution it displays the lineup with what the current one would have been with the substitution. E.g.\
 ![State1](uploads/8ef8fb95329ba601423bc3e5bab64856/State1.png)\
 Initial lineup and then you click on substitution 5->1 at 10 minutes\
