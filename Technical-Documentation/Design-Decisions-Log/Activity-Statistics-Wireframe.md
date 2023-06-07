@@ -12,8 +12,8 @@ Initial lineup and then you click on substitution 5->1 at 10 minutes\
 ![State2](uploads/93b1e83d60c43cab0736bbd21b347486/State2.png)
 The current clicked on substitution could be highlighted to show whats being viewed. See 5 and 1 have swapped places. Then clicking on 1->3 at 16 minutes.\
 ![State3](uploads/0f6f2cd1a66d686b0b84c4aa01b8ff07/State3.png)\
-This would allow for easy visualization of what has happened during what time of the game.
-#Statistics Section
+This would allow for easy visualization of what has happened during what time of the game.\
+**Statistics Section\**
 A timeline view would make it very easy to visualize hotspots during the activity. Also a very quick way to view all statistics without having to scroll.\
 ![Statistics_Section](uploads/b0d6c158fa7c3828b5684890418c527c/Statistics_Section.png)\
 Possible have an option to change between modes for viewing statistics (top right hand corner).
