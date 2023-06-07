@@ -19,5 +19,4 @@ A timeline view would make it very easy to visualize hotspots during the activit
 Possible have an option to change between modes for viewing statistics (top right hand corner).\
 We could also have a colour code in order to show what type of statistic is at which point.\
 ![Statistics_Section_Example_Colour](uploads/4e6329e739c8ade212f4716f11ca24dc/Statistics_Section_Example_Colour.png)\
-Upon hovering on a timeline point a hover section could show up detailing the statistics. (or if you click on it a modal popup could be shown?)\
-![Statistics_Section_Example](uploads/21839dd71dd10555057ba94ea3d7970c/Statistics_Section_Example.png)
+Upon hovering on a timeline point a hover section could show up detailing the statistics. (or if you click on it a modal popup could be shown?)
