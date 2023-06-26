@@ -20,3 +20,5 @@
 3. https://www.mend.io/vulnerability-database/?query=Chart.js
 
 - Minimum viable product [commit](https://eng-git.canterbury.ac.nz/seng302-2023/team-600/-/commit/cdbab2d66e6cd6edac7338509676d26e59510a88)
+
+![image](uploads/7a8460fc5f108906680b9ff27a4cd819/image.png)
