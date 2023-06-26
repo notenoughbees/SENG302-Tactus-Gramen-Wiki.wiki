@@ -18,3 +18,5 @@
 1. https://security.snyk.io/vuln?search=Chart.js
 2. https://nvd.nist.gov/vuln/search/results?form_type=Basic&results_type=overview&query=Chart.js&search_type=all&isCpeNameSearch=false
 3. https://www.mend.io/vulnerability-database/?query=Chart.js
+
+- Minimum viable product [commit](https://eng-git.canterbury.ac.nz/seng302-2023/team-600/-/commit/cdbab2d66e6cd6edac7338509676d26e59510a88)
