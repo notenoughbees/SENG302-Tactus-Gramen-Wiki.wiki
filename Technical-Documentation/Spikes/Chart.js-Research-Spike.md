@@ -14,3 +14,4 @@
 
 - Total hours spent on Research spike:
 	6 hrs
+- Minimum viable product [commit](https://eng-git.canterbury.ac.nz/seng302-2023/team-600/-/commit/cdbab2d66e6cd6edac7338509676d26e59510a88)
