@@ -8,6 +8,6 @@
 
 (26/06/2023) ER diagram scheme for the new activity statistics. For story U34 - Add activity statistics
 
-![image](uploads/303977869970f8fdec31c4a2dcfffbe5/image.png)
+![image](uploads/eeb405d43c49c2d5f9190847185a4606/image.png)
 
-(27/06/2023)
+(27/06/2023) New version of ER diagram for activity statistics.
