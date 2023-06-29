@@ -1,3 +1,0 @@
-## UML diagram of sport pitches and team formations
-A Pitch creates Formations based on its internal state. When a Pitch creates a formation it populates the formation with FormationPosition(s) each of which is associated to a Position contained within the creating Pitch. This ensures that every position on a Formation is occupied and when the Position on a Pitch is changed/updated the position in the Formation is also updated.
-![UML diagram of Sport Pitches and Team Formations](uploads/9568a86f85e2e752c9a2ef6105b9b6da/image.png)
