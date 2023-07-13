@@ -44,6 +44,12 @@ As with the Task and Story DoDs, our Sprint DoD is a list of conditions which mu
 
 All strikes will be documented within our wiki in a **journal of warnings**.
 
+Journal of Warnings
+| Date     | Name   | Event   | Strike Number |
+| -------- | ------ | ------- | ------------- |
+| 13/07/23 | Justin | Standup | 1             |
+|          |        |         |               |
+
 Each strike expires after 3 consecutive formal sessions without receiving another strike.
 
 ## Decision-making Policy
