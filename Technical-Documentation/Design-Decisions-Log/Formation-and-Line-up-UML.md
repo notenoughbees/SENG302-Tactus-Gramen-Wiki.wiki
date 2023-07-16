@@ -1,4 +1,4 @@
 ## UML diagram of Team Formations and Activity Line-ups
 A Formation creates Line-ups based on its internal state. When a Formation creates a Line-up it populates the Line-up with LineUpPosition(s) each of which is associated to a Position contained within the associated Formation. This ensures that every Position in a Formation is displayed in exactly the same position in a Line-up. When a position is moved in a Formation, the same position is also moved in any Line-Ups created from the Formation.
 
-![UML of Formations and Line-ups](uploads/9ee6f6637c5be096153a74b1c0095bd3/FormationLineUpUML__1_.svg)
+![UML of Formations and Line-ups](uploads/192f7f4ea7adcff1adc48b033ad15db6/FormationLineUpUML__1_.svg)
