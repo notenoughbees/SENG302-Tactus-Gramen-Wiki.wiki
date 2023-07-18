@@ -26,4 +26,4 @@
 - [Schema Documentation](Technical%20Documentation/Schema%20Documentation)
 - [SearchService](Technical%20Documentation/SearchService)
 
-[ALL PAGES LIST](Pages)
+[ALL PAGES LIST](pages)
