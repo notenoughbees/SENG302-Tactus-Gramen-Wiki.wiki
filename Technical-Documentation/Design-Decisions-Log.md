@@ -1,21 +1,35 @@
-Log for technical decisions that will impact the architecture of the project (e.g. third party libraries used, database design, patterns implemented, UI/UX design and similar)</span>
+Log for technical decisions that will impact the architecture of the project (e.g. third party libraries used, database design, patterns implemented, UI/UX design and similar)
 
-[Add Activity Statistic Wireframe](Technical Documentation/Design Decisions Log/'Add Activity Statistic' Wireframe)
+#### Wireframes
 
-[Create Activity Form Wireframe](Technical Documentation/Design Decisions Log/Create Activity Form Wireframe)
+[Add Activity Statistic Form](Technical%20Documentation/Design%20Decisions%20Log/'Add%20Activity%20Statistic'%20Wireframe)
 
-[Email Wireframe](Technical Documentation/Design Decisions Log/Email Wireframe)
+[Activity Statistics Dashboard](Technical%20Documentation/Design%20Decisions%20Log/Activity%20Statistics%20Wireframe)
 
-[Login form Wireframe](Technical Documentation/Design Decisions Log/Login form Wireframe)
+[Create Activity Form](Technical%20Documentation/Design%20Decisions%20Log/Create%20Activity%20Form%20Wireframe)
 
-[Search Team Filter Wireframe](Technical Documentation/Design Decisions Log/Search Team Filter Wireframe)
+[Email Format](Technical%20Documentation/Design%20Decisions%20Log/Email%20Wireframe)
 
-[Sports Interests on 'edit profile' Wireframe](Technical Documentation/Design Decisions Log/Sports Interests on 'edit profile' Wireframe)
+[Login Form](Technical%20Documentation/Design%20Decisions%20Log/Login%20form%20Wireframe)
 
-[Team Profile Wireframe](Technical Documentation/Design Decisions Log/Team Profile Wireframe)
+[Search Teams Filter](Technical%20Documentation/Design%20Decisions%20Log/Search%20Team%20Filter%20Wireframe)
 
-[Team Profile: View Team Activities Wireframe](Technical Documentation/Design Decisions Log/Team Profile: View Team Activities Wireframe)
+[Sports Interests on 'edit profile'](Technical%20Documentation/Design%20Decisions%20Log/Sports%20Interests%20on%20'edit%20profile'%20Wireframe)
 
-[View Activities Wireframe](Technical Documentation/Design Decisions Log/View Activities Page Wireframe)
+[Team Aggregated Statistics Dashboard](Technical%20Documentation/Design%20Decisions%20Log/Team%20Aggregated %20Statistics)
 
-[Form validation](Technical%20Documentation/Design%20Decisions%20Log/Form%20Validation)
+[Team Profile](Technical%20Documentation/Design%20Decisions%20Log/Team%20Profile%20Wireframe)
+
+[Team Profile: View Team Activities](Technical%20Documentation/Design%20Decisions%20Log/Team%20Profile:%20View%20Team%20Activities%20Wireframe)
+
+[View Activities](Technical%20Documentation/Design%20Decisions%20Log/View%20Activities%20Page%20Wireframe)
+
+
+
+### UML Diagrams
+[Formation and Line-up UML](Technical%20Documentation/Design%20Decisions%20Log/Formation%20and%20Line%20up%20UML)
+
+
+
+#### Other
+[Form Validation](Technical%20Documentation/Design%20Decisions%20Log/Form%20Validation)
