@@ -12,7 +12,7 @@
 
 ### [Team Documentation](Team%20Documentation)
 
-- [Sprint Retrospectives](Policies/Sprint%20Retrospectives)
+- [Sprint Retrospectives](Team Documentation/Sprint%20Retrospectives)
 
 ### Technical Documentation
 
