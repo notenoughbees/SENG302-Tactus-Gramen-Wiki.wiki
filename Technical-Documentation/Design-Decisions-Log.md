@@ -16,7 +16,7 @@ Log for technical decisions that will impact the architecture of the project (e.
 
 [Sports Interests on 'edit profile'](Technical%20Documentation/Design%20Decisions%20Log/Sports%20Interests%20on%20'edit%20profile'%20Wireframe)
 
-[Team Aggregated Statistics Dashboard](Technical%20Documentation/Design%20Decisions%20Log/Team%20Aggregated %20Statistics)
+[Team Aggregated Statistics Dashboard](Technical%20Documentation/Design%20Decisions%20Log/Team%20Aggregated%20Statistics)
 
 [Team Profile](Technical%20Documentation/Design%20Decisions%20Log/Team%20Profile%20Wireframe)
 
