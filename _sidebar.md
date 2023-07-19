@@ -6,7 +6,7 @@
 
 ### [Policies](Policies)
 
-- [Dependency version process](Policies/Dependency%20version%20process)
+- [Dependency Version Process](Policies/Dependency%20version%20process)
 - [File Naming Policy](Policies/File%20Naming%20Policy)
 - [UI\\UX Guideline](Policies/UI%5CUX%20Guideline)
 
