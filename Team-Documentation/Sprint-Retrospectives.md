@@ -1,8 +1,6 @@
-# Sprint Retrospectives
+## Sprint 1
 
-### Sprint 1
-
-**Action Items**
+#### Action Items
 
 1: Stick to a high-level overview of what we have done, what we will do, and what blockers we are facing during stand-ups. If we have a technical issue that should be discussed in-depth, it should be addressed after the stand-up. \
 2: If there is a significant technical decision to be made for a task (one that is beyond the scope of the story), this should be documented in the wiki before the task can be moved to the "Done" section. \
@@ -10,10 +8,10 @@
 4: Before moving on to another task, review any other tasks that are in the review section in your user story.
 
 
-### Sprint 2
+## Sprint 2
 ![img_3355](uploads/246abc62ce60b2a4790174a27b113ac8/img_3355.jpg)
 
-**Action Items**
+#### Action Items
 
 1: The SMART framework should be adhered to when tasking user stories, breaking tasks into individual actions so that they cannot be broken down any further. \
 Person responsible for writing SMART acronym: Danielle \
@@ -22,11 +20,19 @@ Person responsible for writing SMART acronym: Danielle \
 Person responsible: Angus
 
 
-### Sprint 3
+## Sprint 3
 ![IMG_20230519_1522202](uploads/6d3a383b636a09ad73aa1d86d75920b7/IMG_20230519_1522202.jpg)
 
-**Action Items**\
+#### Action Items
 1: The team will do a team bonding activity outside of SENG302 during sprint 4.\
 2: TDD will be trialed during week 12 of semester 1. 26/05 to 05/06. We will compare the testing coverage (%) and quality against the previous sprints to see how this affected development.\
 3: The first release for the sprint must be before the Monday it is due.
 
+
+## Sprint 4
+![IMG_20230721_155635](uploads/8d90f6f79ec031794bcc800374f78721/IMG_20230721_155635.jpg)
+
+#### Action Items
+1: xxx\
+2: xxx\
+3: xxx\
