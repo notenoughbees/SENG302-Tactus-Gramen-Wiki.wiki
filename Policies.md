@@ -12,7 +12,6 @@ Our Task DoD is a list of conditions that must be met before a task can be marke
 * On the merge request page, make sure 'delete branch after merge' is checked unless you're merging the dev branch.
 * SonarQube should have a coverage of over 80% for any new code.
 
-
 #### Story DoD
 
 As with the Task DoD, our Story DoD is a list of conditions which must be met before a story can be marked 'Done'. Our Story DoD are:
@@ -21,7 +20,6 @@ As with the Task DoD, our Story DoD is a list of conditions which must be met be
 * Before a story is marked 'Done' on scrum board it must have been pushed to our dev branch.
 * dev branch must always be green (i.e. all tests pass, and the project can be built and run from dev at any time).
 * UI aspects should also be included here to keep all interfaces consistent. We may refer to UI guidelines (as a separate document).
-
 
 #### Sprint DoD
 
@@ -32,7 +30,6 @@ As with the Task and Story DoDs, our Sprint DoD is a list of conditions which mu
 * Data migration has been carried out (if needed).
 * Final commit is pushed and merged onto the main branch.
 * The sprint is [correctly tagged](https://scrumboard.csse.canterbury.ac.nz/student-guide/assessment-sprint-deliverables#sprint-deliverables).
-
 
 ## Yellow card policy
 
@@ -45,10 +42,12 @@ As with the Task and Story DoDs, our Sprint DoD is a list of conditions which mu
 All strikes will be documented within our wiki in a **journal of warnings**.
 
 Journal of Warnings
-| Date     | Name   | Event   | Strike Number |
-| -------- | ------ | ------- | ------------- |
-| 13/07/23 | Justin | Standup | 1             |
-|          |        |         |               |
+
+| Date | Name | Event | Strike Number |
+|------|------|-------|---------------|
+| 13/07/23 | Justin | Standup | 1 |
+| 21/06/23 | Bede | Demo planning | 1 |
+| 21/06/23 | Sofonias | Demo planning | 1 |
 
 Each strike expires after 3 consecutive formal sessions without receiving another strike.
 
