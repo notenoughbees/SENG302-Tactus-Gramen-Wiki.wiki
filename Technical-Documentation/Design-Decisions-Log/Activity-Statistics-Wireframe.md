@@ -20,3 +20,7 @@ Possible have an option to change between modes for viewing statistics (top righ
 We could also have a colour code in order to show what type of statistic is at which point.\
 ![Statistics_Section_Example_Colour](uploads/4e6329e739c8ade212f4716f11ca24dc/Statistics_Section_Example_Colour.png)\
 Upon hovering on a timeline point a hover section could show up detailing the statistics. (or if you click on it a modal popup could be shown?)
+
+27/07/23
+Created a wireframe for the substitution stats based on Justins original wireframe
+![substitutionWireframe](uploads/fecda3baa7d106011a4e73615a3ef4c2/substitutionWireframe.png)
