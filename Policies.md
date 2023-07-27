@@ -72,4 +72,5 @@ Our coding standards are:
 Each task should have its own branch associated with it.
 
 Our branch naming format is:\
-Branches should be named as `StoryNumber-TaskNumber-Feature`, eg: `U8-T2-add-navbar`. The story and task numbers come from the backlog.
+Branches should be named as `StoryNumber-TaskNumber-Feature`, eg: `U8-T2-add-navbar`. The story and task numbers come from the backlog.\
+Story branches should be named as `StoryNumber-StoryTitle`, eg: `U8-edit-lineup`. The story number and title come from the backlog.
