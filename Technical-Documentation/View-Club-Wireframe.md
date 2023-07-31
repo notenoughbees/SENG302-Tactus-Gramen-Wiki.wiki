@@ -14,5 +14,5 @@ Better use of space so club managers can be displayed without using tabs
 
 Notes on both options: 
 - Location should include all location fields
-- Teams could be displayed as either table or cards. For cards option, should look similar to last 5 activities cards. These are a good size and look much nicer than my activities cards. 
+- Teams could be displayed as either table or cards. For cards option, should look similar to last 5 activities cards. These are a more suitable size compared to the 'My Activities' cards. 
 ![image](uploads/1024c022fb713b9676eedfbae77daf00/image.png)
