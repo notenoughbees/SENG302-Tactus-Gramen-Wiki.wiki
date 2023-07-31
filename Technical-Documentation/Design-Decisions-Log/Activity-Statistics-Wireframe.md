@@ -4,11 +4,11 @@ Because the currently activity card is so big on the view activity page I believ
 ![image](uploads/11739804e03fcc1c3dc89406098a1143/image.png)\
 For game and friendlies it would be a bit more complicated. ![Activity_Individual_Statistics](uploads/13fcc1a0e0e429ab4eaf9da143e20d60/Activity_Individual_Statistics.png)\
 Upon hovering (or clicking) a possible view for what the showing of points could look like.\
-![HoverPlayerPoints](uploads/58c45bc988b23ade67c00d27209a2299/HoverPlayerPoints.png) e.g. ![HoverPlayerPointsExample](uploads/72804cc387821278ab4a2b9bd6424109/HoverPlayerPointsExample.png) 
+![HoverPlayerPoints](uploads/58c45bc988b23ade67c00d27209a2299/HoverPlayerPoints.png) e.g. ![HoverPlayerPointsExample](uploads/72804cc387821278ab4a2b9bd6424109/HoverPlayerPointsExample.png)
 
 EDIT 23-07-31: New wireframe for the hover menu, since scores do not have a point value, so the menu can only show the times that the scores happened and the total number of scores:
 
-![image.png](uploads/03676977e9407a0849ba7b74039b6305/image.png)
+![image.png](uploads/f12d99495dd5efbd22c6e6274e5a2602/image.png)
 
 A possible feature of the substitutions could be when clicking on a substitution it displays the lineup with what the current one would have been with the substitution. E.g.\
 ![State1](uploads/8ef8fb95329ba601423bc3e5bab64856/State1.png)\
