@@ -1,6 +1,12 @@
-Form page:
+WIREFRAME 1
 
-![dsi61_31-07-2023_16-09-38.jpg](uploads/f36135570ffc0927173ab369b42bd8da/dsi61_31-07-2023_16-09-38.jpg)
+Form page:
+![dsi61_31-07-2023_16-09-38](uploads/08b9a36fdd688992209e50a1e22e418a/dsi61_31-07-2023_16-09-38.jpg)
+
+Update after feedback: grey message is removed since the teams dropdown now shows the club icons, so they explain why teams already in a club won't be selectable.
+
+
+WIREFRAME 2
 
 Close-up of the "Teams in Club" dropdown - a multiple-selection dropdown that supports images and disabled options:
 
