@@ -8,6 +8,8 @@ Log for technical decisions that will impact the architecture of the project (e.
 
 [Create Activity Form](Technical%20Documentation/Design%20Decisions%20Log/Create%20Activity%20Form%20Wireframe)
 
+[Create Club Form](Technical%20Documentation/Design%20Decisions%20Log/Create%20Club%20Wireframe)
+
 [Email Format](Technical%20Documentation/Design%20Decisions%20Log/Email%20Wireframe)
 
 [Login Form](Technical%20Documentation/Design%20Decisions%20Log/Login%20form%20Wireframe)
@@ -24,13 +26,10 @@ Log for technical decisions that will impact the architecture of the project (e.
 
 [View Activities](Technical%20Documentation/Design%20Decisions%20Log/View%20Activities%20Page%20Wireframe)
 
-
-
 ### UML Diagrams
+
 [Formation and Line-up UML](Technical%20Documentation/Design%20Decisions%20Log/Formation%20and%20Line%20up%20UML)
 
 [Form Validation](Technical%20Documentation/Design%20Decisions%20Log/Form%20Validation)
-
-
 
 #### Other
