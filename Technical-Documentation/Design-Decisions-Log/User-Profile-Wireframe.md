@@ -1,1 +1,3 @@
-[Profile_Page_Wireframe.pdf](uploads/101f51d4b85d12aa0e22fc0dde6fd353/Profile_Page_Wireframe.pdf)
+[Profile_Page_Wireframe.pdf V1](uploads/101f51d4b85d12aa0e22fc0dde6fd353/Profile_Page_Wireframe.pdf)
+
+[Profile_Page_Wireframe.pdf V2](uploads/a2b41263046734f715d4966d01c0ac72/Profile_Page_Wireframe.pdf)
