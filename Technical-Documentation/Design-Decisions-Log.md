@@ -26,7 +26,7 @@ Log for technical decisions that will impact the architecture of the project (e.
 
 [View Activities](Technical%20Documentation/Design%20Decisions%20Log/View%20Activities%20Page%20Wireframe)
 
-[User Profile](Technical%20Documentation/Design%20Decisions%20Log/User%20Profile%20Wireframe)
+[User Profile Wireframe](Technical%20Documentation/Design%20Decisions%20Log/User%20Profile%20Wireframe)
 
 ### UML Diagrams
 
