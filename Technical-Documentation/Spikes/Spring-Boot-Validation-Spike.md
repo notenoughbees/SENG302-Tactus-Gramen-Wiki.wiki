@@ -9,6 +9,11 @@ We would like a new validation process to help speed up our development and have
 
 During this spike we researched how to implement the new validation along with doing a small refactor test to see how viable this would be in our product. This test included multi variable dependency validation, single variable validation and class (in our case, a form) validation. All were very easy to work with and understand.
 
+This library has no security vulnerabilities, as shown in these searches.
+[NVD](https://nvd.nist.gov/vuln/search/results?form_type=Basic&results_type=overview&query=spring-boot-starter-validation&search_type=all&isCpeNameSearch=false)
+[SNYK](https://security.snyk.io/vuln/?search=spring-boot-starter-validation)
+[MEND](https://www.mend.io/vulnerability-database/?query=spring-boot-starter-validation)
+
 **_Pros_**
 - Fast development with many predefined validation methods
 - Easy customization with custom validation annotations
