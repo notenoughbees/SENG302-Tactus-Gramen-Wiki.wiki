@@ -9,6 +9,8 @@ We would like a new validation process to help speed up our development and have
 
 During this spike we researched how to implement the new validation along with doing a small refactor test to see how viable this would be in our product. This test included multi variable dependency validation, single variable validation and class (in our case, a form) validation. All were very easy to work with and understand.
 
+Basic tutorial to get the basics of this package and how it can be used with [thymeleaf](https://spring.io/guides/gs/validating-form-input/).
+
 This library has no security vulnerabilities, as shown in these searches.\
 [NVD](https://nvd.nist.gov/vuln/search/results?form_type=Basic&results_type=overview&query=spring-boot-starter-validation&search_type=all&isCpeNameSearch=false)\
 [SNYK](https://security.snyk.io/vuln/?search=spring-boot-starter-validation)\
