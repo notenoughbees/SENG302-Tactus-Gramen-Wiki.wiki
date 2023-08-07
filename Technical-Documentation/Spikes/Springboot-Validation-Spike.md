@@ -5,7 +5,7 @@ We would like a new validation process to help speed up our development and have
  
 **Proposed package**
 - Name: Spring boot Starter Validation
-- Version x (current as of 7/08/2023)
+- Version 3.0.2 (current as of 7/08/2023)
 
 During this spike we researched how to implement the new validation along with doing a small refactor test to see how viable this would be in our product. This test included multi variable dependency validation, single variable validation and class (in our case, a form) validation. All were very easy to work with and understand.
 
