@@ -1,4 +1,4 @@
-_Research spike log (Library support for team location autocomplete)_
+_Research spike log (Library support for team location autocomplete)_\
 Spike Duration: 3 hrs (6 hrs total due to 2 people working together) 
 
 We would like a new validation process to help speed up our development and have a design for entities/forms that are quick to build upon and understand.
