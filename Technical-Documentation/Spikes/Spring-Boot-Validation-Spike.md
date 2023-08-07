@@ -4,7 +4,7 @@ Spike Duration: 3 hrs (6 hrs total due to 2 people working together)
 We would like a new validation process to help speed up our development and have a design for entities/forms that are quick to build upon and understand.
  
 **Proposed package**
-- Name: Spring boot Starter Validation
+- Name: Spring Boot Starter Validation
 - Version 3.0.2 (current as of 7/08/2023, managed under org.springframework.boot group)
 
 During this spike we researched how to implement the new validation along with doing a small refactor test to see how viable this would be in our product. This test included multi variable dependency validation, single variable validation and class (in our case, a form) validation. All were very easy to work with and understand.
