@@ -7,3 +7,5 @@
 [CSS framework spike log](Technical Documentation/Spikes/CSS framework spike log)
 
 [Sport Pitch Graphical Representation Log](Technical Documentation/Spikes/Create graphical representation of a sport pitch spike)
+
+[Springboot Validation Spike Log](Technical Documentation/Spikes/Springboot Validation Spike)
