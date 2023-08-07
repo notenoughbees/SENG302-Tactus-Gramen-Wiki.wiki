@@ -8,4 +8,4 @@
 
 [Sport Pitch Graphical Representation Log](Technical Documentation/Spikes/Create graphical representation of a sport pitch spike)
 
-[Springboot Validation Spike Log](Technical Documentation/Spikes/Springboot Validation Spike)
+[Spring Boot Validation Spike Log](Technical Documentation/Spikes/Spring Boot Validation Spike)
