@@ -38,3 +38,12 @@ Person responsible: Angus
 1: **Wireframes**: <span dir="">During tasking phase make sure that there is a task for creating a wireframe for the story. When starting a task, refer to the wireframe created for the story</span>.\\\
 2: **Co-location**: <span dir="">Every Wednesday at 2pm, the team can meet up during our SENG302 allocated session time for 2 hours to co-locate and program.</span>\\\
 3: **Planning**: <span dir="">During planning 1 of the sprint make sure we limit the number of story point we take on to 82.5 points</span> (this is taken from the average of the past 2 sprints, and adjusted for 7 members).
+
+## Sprint 5
+
+### Action Items
+
+1. During the planning phase, we split off into pairs to task. After a pair tasks a story, another pair will review these tasks.
+2. Tasks should be in a Given, When, Then format.
+3. We will conduct a weather check after every standup.
+4. Collocated sessions will occur 2 days a week, for a minimum of 2 hours. (Days and Times TBC).
