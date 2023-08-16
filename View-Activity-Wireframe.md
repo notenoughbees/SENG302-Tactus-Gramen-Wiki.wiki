@@ -1,0 +1,1 @@
+![view_activity_wireframe](uploads/914bd64b1415b7808a3086694e01c16f/view_activity_wireframe.jpg)
