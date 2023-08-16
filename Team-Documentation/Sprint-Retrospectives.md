@@ -46,4 +46,4 @@ Person responsible: Angus
 1. During the planning phase, we split off into pairs to task. After a pair tasks a story, another pair will review these tasks.
 2. Tasks should be in a Given, When, Then format.
 3. We will conduct a weather check after every standup.
-4. Collocated sessions will occur 2 days a week, for a minimum of 2 hours. (Days and Times TBC).
+4. Collocated sessions will occur directly after every standup session (Monday after 3:15pm and Thursday after 4:15pm), for a minimum of 2 hours.
