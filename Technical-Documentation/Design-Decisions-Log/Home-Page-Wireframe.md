@@ -1,0 +1,3 @@
+![home_page_wireframe_1](uploads/734d49c1bec3995a22243f168d88c97a/home_page_wireframe_1.jpg)
+
+![home_page_wireframe_2](uploads/141d62d23fc2e04329056588ad4e304a/home_page_wireframe_2.jpg)
