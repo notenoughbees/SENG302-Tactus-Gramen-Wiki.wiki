@@ -32,6 +32,7 @@ Log for technical decisions that will impact the architecture of the project (e.
 
 [View Activity Wireframe](Technical%20Documentation/Design%20Decisions%20Log/View%20Activity%20Wireframe)
 
+[Navigation bar/sidebar Wireframe](Technical-Documentation/Design-Decisions-Log/Navigation-Bar)
 
 ### UML Diagrams
 
