@@ -34,6 +34,8 @@ Log for technical decisions that will impact the architecture of the project (e.
 
 [Navigation bar/sidebar Wireframe](Technical-Documentation/Design-Decisions-Log/Navigation-Bar)
 
+[Home Page/Landing Page wireframe](Technical-Documentation/Design-Decisions-Log/Home-Page-Wireframe)
+
 ### UML Diagrams
 
 [Formation and Line-up UML](Technical%20Documentation/Design%20Decisions%20Log/Formation%20and%20Line%20up%20UML)
