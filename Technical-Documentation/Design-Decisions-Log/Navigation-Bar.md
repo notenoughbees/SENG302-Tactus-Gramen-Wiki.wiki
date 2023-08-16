@@ -1,0 +1,1 @@
+![navigation_sidebar_wireframe](uploads/e6fabee1f8503a3ccda28e6057cda719/navigation_sidebar_wireframe.jpg)
