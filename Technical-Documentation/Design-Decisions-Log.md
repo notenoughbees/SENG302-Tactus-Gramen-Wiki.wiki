@@ -16,6 +16,8 @@ Log for technical decisions that will impact the architecture of the project (e.
 
 [Search Teams Filter](Technical%20Documentation/Design%20Decisions%20Log/Search%20Team%20Filter%20Wireframe)
 
+[Search Teams and Users Wireframe](/Technical Documentation/Design Decisions Log/Search Users and Teams Wireframe)
+
 [Sports Interests on 'edit profile'](Technical%20Documentation/Design%20Decisions%20Log/Sports%20Interests%20on%20'edit%20profile'%20Wireframe)
 
 [Team Aggregated Statistics Dashboard](Technical%20Documentation/Design%20Decisions%20Log/Team%20Aggregated%20Statistics)
@@ -29,6 +31,7 @@ Log for technical decisions that will impact the architecture of the project (e.
 [User Profile Wireframe](Technical%20Documentation/Design%20Decisions%20Log/User%20Profile%20Wireframe)
 
 [View Activity Wireframe](Technical%20Documentation/Design%20Decisions%20Log/View%20Activity%20Wireframe)
+
 
 ### UML Diagrams
 
