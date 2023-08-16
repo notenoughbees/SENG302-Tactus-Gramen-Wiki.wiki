@@ -1,0 +1,1 @@
+![search_users_and_teams_wireframe](uploads/c6f4e1879452299fb675b46165f05fc0/search_users_and_teams_wireframe.jpg)
