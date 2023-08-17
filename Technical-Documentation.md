@@ -30,6 +30,8 @@
 
 [Sport pitch graphical representation log](Technical-Documentation/Spikes/Create-graphical-representation-of-a-sport-pitch-spike)
 
+[Scribe Java OAuth](Technical-Documentation/Spikes/scribejava)
+
 #### General / Other
 
 [Environmental Variables Setup Guide](Technical%20Documentation/Environmental%20Variables%20Setup%20Guide)
