@@ -10,4 +10,4 @@
 
 [Spring Boot Validation Spike Log](Technical Documentation/Spikes/Spring Boot Validation Spike)
 
-[Spring Boot Validation Spike Log](Technical Documentation/Spikes/Scribe-Java)
+[Scribe Java OAuth](Technical Documentation/Spikes/Scribe-Java)
