@@ -10,4 +10,4 @@
 
 [Spring Boot Validation Spike Log](Technical Documentation/Spikes/Spring Boot Validation Spike)
 
-[Scribe Java OAuth](Technical Documentation/Spikes/Scribe-Java)
+[Garmin Spike Log](Technical-Documentation/Spikes/Connecting-Garmin-Spike-Log)
