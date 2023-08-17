@@ -1,1 +1,0 @@
-[##Scribe Java](https://github.com/scribejava/scribejava)
