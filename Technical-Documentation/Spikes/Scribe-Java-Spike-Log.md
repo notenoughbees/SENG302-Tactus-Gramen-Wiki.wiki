@@ -8,3 +8,22 @@ Other notable libraries we have considered are:
 - [KOAuth](https://github.com/kovacshuni/koauth) (Less documentation and looks harder to use, implement, and learn)
 
 We have chosen to use ScribeJava because it supports OAuth 1.0a, is advertised as being incredibily simple to understand and set up, and has easy-to-read documentation for exactly how to set it up, with plenty of example code to look at too. We are using the latest version (Version 8.3.3) at the time of writing, because the official documentation advises to always use the latest version.
+
+## Setup
+Setting up ScribeJava was just a matter of following the ["getting started"](https://github.com/scribejava/scribejava/wiki/Getting-Started) guide and their [Twitter example for OAuth 1.0a](https://github.com/scribejava/scribejava/blob/master/scribejava-apis/src/test/java/com/github/scribejava/apis/examples/TwitterExample.java).
+
+When while setting up the library, the most painful part was trying to set the (optional) call back parameter when getting the authorization URL to redirect the user to during the processing of getting the user to authorize the request token acquired from Garmin.
+In theory, we should have been able to set the callback function when using the ServiceBuilder class in order to create a OAuth10aService Object:
+```
+public OAuth10aService getService() {
+    return new ServiceBuilder(GARMIN_KEY)
+            .apiSecret(GARMIN_SECRET)
+            .callback(callback)
+            .build(GarminApi10a.instance());
+}
+```
+However, when using the built service object to get the redirect URL pointing to Garmin's website:
+```
+service.getAuthorizationUrl(requestToken);
+```
+The returned URL did not contain the `oauth_callback` parameter and thus after signing in and accepting the permissions on Garmin's website, we were not redirected back to our application.
