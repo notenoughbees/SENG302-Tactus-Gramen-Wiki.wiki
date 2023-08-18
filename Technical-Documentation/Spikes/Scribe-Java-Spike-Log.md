@@ -18,6 +18,7 @@ We have chosen to use ScribeJava because it supports OAuth 1.0a, is advertised a
 
 ## Spike branch
 [UW1-T181-Spike-connect-garmin-form](https://eng-git.canterbury.ac.nz/seng302-2023/team-600/-/tree/UW1-T181-Spike-connect-garmin-form)
+Initially, we created this branch for spiking Garmin API and connecting a user's account to Garmin's API and retrieving data from their Garmin Connect account. However, we quickly realised that this whole process was just OAuth 10.a protocol.
 
 ## Setup
 Setting up ScribeJava was just a matter of following the ["getting started"](https://github.com/scribejava/scribejava/wiki/Getting-Started) guide and their [Twitter example for OAuth 1.0a](https://github.com/scribejava/scribejava/blob/master/scribejava-apis/src/test/java/com/github/scribejava/apis/examples/TwitterExample.java).
