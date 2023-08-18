@@ -16,6 +16,9 @@ Other notable libraries and alternatives we have considered are:
 
 We have chosen to use ScribeJava because it supports OAuth 1.0a, is advertised as being incredibily simple to understand and set up, and has easy-to-read documentation for exactly how to set it up, with plenty of example code to look at too. We are using the latest version (Version 8.3.3) at the time of writing, because the official documentation advises to always use the latest version.
 
+## Spike branch
+[UW1-T181-Spike-connect-garmin-form](https://eng-git.canterbury.ac.nz/seng302-2023/team-600/-/tree/UW1-T181-Spike-connect-garmin-form)
+
 ## Setup
 Setting up ScribeJava was just a matter of following the ["getting started"](https://github.com/scribejava/scribejava/wiki/Getting-Started) guide and their [Twitter example for OAuth 1.0a](https://github.com/scribejava/scribejava/blob/master/scribejava-apis/src/test/java/com/github/scribejava/apis/examples/TwitterExample.java).
 
