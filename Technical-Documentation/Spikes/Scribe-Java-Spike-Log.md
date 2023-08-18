@@ -34,3 +34,8 @@ However, when using the built service object to get the redirect URL pointing to
 service.getAuthorizationUrl(requestToken);
 ```
 The returned URL did not contain the `oauth_callback` parameter and thus after signing in and accepting the permissions on Garmin's website, we were not redirected back to our application.
+
+## Potential security risks
+- [NVD](https://nvd.nist.gov/vuln/search/results?form_type=Basic&results_type=overview&query=scribe&search_type=all&isCpeNameSearch=false)
+- [Security SNYK](https://security.snyk.io/vuln?search=scribe)
+- [Security Database](https://www.mend.io/vulnerability-database/?query=scribe)
