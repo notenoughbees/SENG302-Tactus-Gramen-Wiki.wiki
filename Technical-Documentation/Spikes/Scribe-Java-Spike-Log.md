@@ -39,3 +39,7 @@ The returned URL did not contain the `oauth_callback` parameter and thus after s
 - [NVD](https://nvd.nist.gov/vuln/search/results?form_type=Basic&results_type=overview&query=scribe&search_type=all&isCpeNameSearch=false)
 - [Security SNYK](https://security.snyk.io/vuln?search=scribe)
 - [Security Database](https://www.mend.io/vulnerability-database/?query=scribe)
+Searching for the package "Scribe" and "ScribeJava" on the above security databases, yield little to no results and the few results that do display are not related to the ScribeJava library.
+
+## Licencing
+ScribeJava is licenced under a MIT licence, meaning that we are able to use it without limitation or restriction as long as the copyright notice and permission notice remains in the software.
