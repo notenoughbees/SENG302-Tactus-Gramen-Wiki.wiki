@@ -7,4 +7,4 @@ Other notable libraries we have considered are:
 - [Signpost](https://github.com/mttkay/signpost) (Looks relatively simple to use but is not as popular as Scribe)
 - [KOAuth](https://github.com/kovacshuni/koauth) (Less documentation and looks harder to use, implement, and learn)
 
-We have chosen to use ScribeJava because it supports OAuth 1.0a, is advertised as being incredibily simple to understand and set up, and has easy-to-read documentation for exactly how to set it up, with plently of example code to look at too. We are using the latest version at the time of writing, because the official documentation advises to always use the latest version.
+We have chosen to use ScribeJava because it supports OAuth 1.0a, is advertised as being incredibily simple to understand and set up, and has easy-to-read documentation for exactly how to set it up, with plenty of example code to look at too. We are using the latest version (Version 8.3.3) at the time of writing, because the official documentation advises to always use the latest version.
