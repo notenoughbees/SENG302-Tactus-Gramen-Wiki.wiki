@@ -2,4 +2,8 @@
 
 Button for uploading Garmin data, and graphs for Garmin stats:
 
-![image.png](uploads/e70c6878ce6e8ccfc2995ff56a4c4a69/image.png)
+EDIT: The Garmin information only shows for **personal** activites (and that you own)! Since personal activities don't have the Statistics dashboard, the Garmin Statistics dashboard is actually the only dashboard that displays for these activities.
+
+ 
+
+![image.png](uploads/ee17723948a658695ca72b24be1baedb/image.png)
