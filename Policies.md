@@ -31,12 +31,14 @@ As with the Task and Story DoDs, our Sprint DoD is a list of conditions which mu
 * Data migration has been carried out (if needed).
 * Final commit is pushed and merged onto the main branch.
 * The sprint is [correctly tagged](https://scrumboard.csse.canterbury.ac.nz/student-guide/assessment-sprint-deliverables#sprint-deliverables).
+* External libraries are suitably up-to-date
+* Security databases [NVD](https://nvd.nist.gov/vuln/search/), [Security SNYK](https://security.snyk.io/vuln) and [Security Database](https://www.mend.io/vulnerability-database/) have been checked to ensure the external libraries don't have security vulnerabilities.
 
 ## Yellow card policy
 
 ##### Lateness
 
-1. If a member is late by over 5 minutes to stand-ups or 10 minutes to other sessions without letting the team (and PO if necessary) know, they will have to bring snacks to the next session. This is the first strike.
+1. If a team member is late by over 5 minutes to stand-ups or 10 minutes to other sessions without letting the team (and PO if necessary) know, they will have to bring snacks to the next session. This is the first strike.
 2. After a second strike, another team member will be [randomly selected](https://wheelofnames.com/kcd-qpw) to talk to the problematic member and try to resolve the issue within the team.
 3. If a team member continues with this behaviour (receiving three strikes), we will communicate with the scrum master to resolve the issue.
 
@@ -56,7 +58,7 @@ Each strike expires after 3 consecutive formal sessions without receiving anothe
 
 If the team faces a disagreement regarding the project:
 
-1. Majority vote, on the case of a tie we go to the scrum master.
+1. Majority vote, in the case of a tie we go to the scrum master.
 
 ## Manual Testing Policy
 
@@ -72,5 +74,4 @@ Our coding standards are:
 Each task should have its own branch associated with it.
 
 Our branch naming format is:\
-Branches should be named as `StoryNumber-TaskNumber-Feature`, eg: `U8-T2-add-navbar`. The story and task numbers come from the backlog.\
-Story branches should be named as `StoryNumber-StoryTitle`, eg: `U8-edit-lineup`. The story number and title come from the backlog.
+Branches should be named as `StoryNumber-TaskNumber-Feature`, eg: `U8-T2-add-navbar`. The story and task numbers come from the backlog.
