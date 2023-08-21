@@ -44,7 +44,7 @@ The returned URL did not contain the `oauth_callback` parameter and thus after s
 ![OAuth 1.0a Authentication](uploads/71d4c12f20e0d591cdd4a58537df0ad5/image.png)
 
 The consumer key (our key) and secret for making API request calls to Garmin is stored in environment variables (.env file) so it it never pushed into code.
-
+### Acquiring user access token and token secret
 1. Acquire Unauthorized Request Token and Token Secret.
     - This requires us to send our Consumer key and consumer secret to Garmin.
     - The acquired unauthorized  request token and secret are stored in plain text.
