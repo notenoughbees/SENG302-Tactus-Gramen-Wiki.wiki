@@ -5,7 +5,7 @@ After performing OAuth, the user access tokens and token secrets are useful outp
 
 The Access token is stored in the database as a `GarminAccessToken` broken down into the two parts, token and secret. However, when making a request to Garmin using [ScribeJava]([spike log can be found here](/Technical-Documentation/Spikes/Scribe-Java-Spike-Log)), we must use an OAuth1AccessToken to make the request as outlined in the ["getting started"](https://github.com/scribejava/scribejava/wiki/Getting-Started#step-five-sign-request) documentation.
 ```
-// Example from https://github.com/scribejava/scribejava/wiki/Getting-Started#step-five-sign-request
+// Example from [https://github.com/scribejava/scribejava/wiki/Getting-Started#step-five-sign-request](https://github.com/scribejava/scribejava/wiki/Getting-Started#step-five-sign-request)
 final OAuthRequest request = new OAuthRequest(Verb.GET, "https://api.twitter.com/1.1/account/verify_credentials.json");
 service.signRequest(accessToken, request); // the access token from step 4
 final Response response = service.execute(request);
