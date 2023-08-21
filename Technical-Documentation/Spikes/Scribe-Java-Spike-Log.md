@@ -41,7 +41,7 @@ service.getAuthorizationUrl(requestToken);
 The returned URL did not contain the `oauth_callback` parameter and thus after signing in and accepting the permissions on Garmin's website, we were not redirected back to our application.
 
 ## OAuth 1.0a Authentication Process
-![OAuth 1.0a Authentication](uploads/71d4c12f20e0d591cdd4a58537df0ad5/image.png)
+![OAuth 1.0a Authentication](uploads/936de54a89c688f43815d929d9c6f7a3/image.png)
 
 The consumer key (our key) and secret for making API request calls to Garmin is stored in environment variables (.env file) so it it never pushed into code.
 ### Acquiring user access token and token secret
