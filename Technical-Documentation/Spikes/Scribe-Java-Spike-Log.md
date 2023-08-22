@@ -47,11 +47,11 @@ The consumer key (our key) and secret for making API request calls to Garmin are
 ### Acquiring user access token and token secret
 1. Acquire unauthorized request token and token secret.
     - This requires us to send our consumer key and consumer secret to Garmin.
-    - The acquired unauthorized  request token and secret are stored in plain text.
+    - The acquired unauthorized request token is stored in plain text in the user's browser's cookies with a short expiry.
 1.  User authorizes our acquired request token when they are redirected to the Garmin Connect website by us.
-1. Acquire user access token and token secret.
-    - The token and token secret are also stored in the database in plain text.
-    - The unauthorized request token and token secret are deleted from the database as we no longer need them.
+1. Acquire user access token and token secret from Garmin after user has granted us access.
+    - The token and token secret are encrypted and stored in the database.
+    - The unauthorized request token and token secret are deleted from the browser's cookies (if they still remain).
 
 ## Potential security risks
 - [NVD](https://nvd.nist.gov/vuln/search/results?form_type=Basic&results_type=overview&query=scribe&search_type=all&isCpeNameSearch=false)
