@@ -34,3 +34,10 @@ Profile images have three custom classes for styling based on whether the image 
 
 #### Form inputs with type `number`
 By default, HTML inputs with type `number` include spinners (arrows for incrementing and decrementing the number value) on the right side of the box. Custom CSS is used site wide to override this property and disable it outright. If the spinner feature is ever required in an element, override `input::--webkit-outer-spin-button` and `input::--webkit-outer-spin-button`'s `-webkit-apperance` using `!important`.
+
+## Bootstrap themeing
+#### Light and Dark mode
+By default, bootstrap comes with light and dark themes. The base colours and styling for these themes can be overwritten in our /resources/scss/main.scss file and uses the scss language.
+
+Example light and dark theme overrides
+![image](uploads/0fb349477a82b31a975f7fc11756f20d/image.png)
