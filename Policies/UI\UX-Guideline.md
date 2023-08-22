@@ -36,8 +36,22 @@ Profile images have three custom classes for styling based on whether the image 
 By default, HTML inputs with type `number` include spinners (arrows for incrementing and decrementing the number value) on the right side of the box. Custom CSS is used site wide to override this property and disable it outright. If the spinner feature is ever required in an element, override `input::--webkit-outer-spin-button` and `input::--webkit-outer-spin-button`'s `-webkit-apperance` using `!important`.
 
 ## Bootstrap themeing
+#### Colours
+Bootstrap comes with a colour pallet that is applied across our application. The main colour options are:
+- primary
+- secondary
+- tertiary
+- success
+- info
+- warning
+- danger
+- light
+- dark
+To access these colours in your custom CSS please use `var(--bs-primary)`
+
 #### Sass
 Bootstrap uses scss files (Sassy CSS) to compile the bootstrap files we use in our application. as outlined in [this spike](https://eng-git.canterbury.ac.nz/seng302-2023/team-600/-/wikis/Bootstrap-themes-spike)
+
 #### Light and Dark mode
 By default, bootstrap comes with light and dark themes. The base colours and styling for these themes can be overwritten in our /resources/scss/main.scss file and uses the scss language.
 
