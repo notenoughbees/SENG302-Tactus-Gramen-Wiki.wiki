@@ -59,3 +59,5 @@ By default, bootstrap comes with light and dark themes. The base colours and sty
 
 Example light and dark theme overrides
 ![image](uploads/0fb349477a82b31a975f7fc11756f20d/image.png)
+
+To find sass variables for specific Bootstrap elements, visit the documentation and scroll down to the Sass variables section. [Example](https://getbootstrap.com/docs/5.3/components/card/#sass-variables)
