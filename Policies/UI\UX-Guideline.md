@@ -47,6 +47,8 @@ Bootstrap comes with a colour pallet that is applied across our application. The
 - danger
 - light
 - dark
+
+
 To access these colours in your custom CSS please use `var(--bs-primary)`
 
 #### Sass
