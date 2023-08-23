@@ -43,16 +43,17 @@ The returned URL did not contain the `oauth_callback` parameter and thus after s
 ## OAuth 1.0a Authentication Process
 ![OAuth 1.0a Authentication](uploads/936de54a89c688f43815d929d9c6f7a3/image.png)
 
-The consumer key (our key) and secret for making API request calls to Garmin are stored in our environment variables (.env file) so they are never pushed into code.
-### Acquiring user access token and token secret
-1. Acquire unauthorized request token and token secret.
-    - This requires us to send our consumer key and consumer secret to Garmin.
-    - The acquired unauthorized request token is stored in plain text in the user's browser's cookies with a 1 hour expiry, HTTP only, secure on, and SameSite Lax.
-    - When a user logs out of the application request token is removed from the browser.
-1.  User authorizes our acquired request token when they are redirected to the Garmin Connect website by us.
-1. Acquire user access token and token secret from Garmin after user has granted us access.
-    - The token and token secret are encrypted and stored in the database.
-    - The unauthorized request token and token secret are deleted from the browser's cookies (if they have not already expired).
+1. Acquire unauthorized request token and token secret. 
+    - This requires us to send our consumer key and consumer secret to Garmin. The consumer key and consumer secret are stored in our environment variables on GitLab and in an .env file on our local machines. 
+    - The acquired unauthorized request token is stored in plain text in the user's browser's cookies with a 1-hour expiry, HTTP only, secure on, and SameSite Lax. 
+    - When a user logs out of the application, the request token is removed from the browser. 
+1. User authorizes our acquired request token when they are redirected to the Garmin Connect website by us. 
+    - The request token is added to the request parameters of the redirect URL to Garmin Connect. 
+1. Acquire the user access token and token secret from Garmin after the user has granted us access. 
+    - The token and token secret are encrypted and stored in the database using AES. 
+    - The AES key is generated from a secret password and salt which is also stored in environment variables on GitLab and our .env files. 
+    - The production password and salt are only stored on Gitlab and not on our local machines, the development password and salt are stored in our .env files and also on GitLab. 
+    - The unauthorized request token and token secret are deleted from the browser's cookies (if they have not already expired). 
 
 ## Potential security risks
 - [NVD](https://nvd.nist.gov/vuln/search/results?form_type=Basic&results_type=overview&query=scribe&search_type=all&isCpeNameSearch=false)
