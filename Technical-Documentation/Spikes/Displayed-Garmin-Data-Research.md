@@ -1,1 +1,1 @@
-.
+We want to find out from researching the Garmin API documentation, what data can we get from the API to display on our application?
