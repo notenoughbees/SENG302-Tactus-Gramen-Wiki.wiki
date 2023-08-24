@@ -13,3 +13,5 @@
 [Scribe Java Spike Log](Technical-Documentation/Spikes/Scribe-Java-Spike-Log)
 
 [Garmin Connect Spike Log](Technical-Documentation/Spikes/Garmin-Connect-Spike-Log)
+
+[Displayed Garmin Data Research](Technical-Documentation/Spikes/Displayed-Garmin-Data-Research)
