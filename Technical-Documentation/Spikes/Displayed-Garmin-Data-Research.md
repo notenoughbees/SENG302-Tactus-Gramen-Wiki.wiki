@@ -24,6 +24,6 @@ Then each of the samples may also return many parameters but some of the followi
 - speedMetersPerSecond (float) - this field is not supported for pool swimming activities
 - stepsPerMinute (float)
 - totalDistanceInMeters (float)
-- powerInWatts (float) - this field can be used for the calories graph
+- powerInWatts (float) - this field can be used for the calories graph task in UW3 by converting the power into calories
 
 In the future we may want to display personal data such as daily goals which
