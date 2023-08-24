@@ -26,3 +26,4 @@ Then each of the samples will also return many parameters but some of the follow
 - totalDistanceInMeters (float)
 - powerInWatts (float) - this field can be used for the calories graph
 
+In the future we may want to display personal data such as daily goals which
