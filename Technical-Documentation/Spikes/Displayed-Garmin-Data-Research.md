@@ -1,6 +1,6 @@
 We want to find out from researching the Garmin API documentation, what data can we get from the API to display on our application?
 
-Garmin's Activity API has a couple endpoints we can use for retrieving the users activities.
+Garmin's Activity API has endpoints we can use for retrieving the users activities.
 We can use the Activity Details Summaries endpoint to get a list of activity details summaries between a specific time range using https://apis.garmin.com/wellness-api/rest/activityDetails, with request parameters of uploadStartTimeInSeconds and uploadEndTimeInSeconds, which are both UTC timestamps.
 
 This endpoint returns a JSON array where each activity detail contains a summary and list of samples. Each sample contains details about the activity at a specific point in time.
@@ -27,4 +27,15 @@ Then each of the samples may also return many parameters but some of the followi
 - totalDistanceInMeters (float)
 - powerInWatts (float) - this field can be used for the calories graph task in UW3 by converting the power into calories
 
-In the future we may want to display personal data such as daily goals which
+If the Activity API endpoint is not useful or available then an alternative endpoint we could use is the Epoch summary endpoint with https://apis.garmin.com/wellness-api/rest/epochs. This takes request parameters uploadStartTimeInSeconds and uploadEndTimeInSeconds to specify a time range to find the summary.
+
+This endpoint could be used if there is insufficient data to create any of the graphs for the activity, although this endpoint does not include any heart rate information.
+
+The response is a JSON array of wellness monitoring summaries. A wellness monitoring summary may contain many parameters but the ones important to us would be:
+- summaryId (string)
+- startTimeInSeconds (integer)
+- activityType (string)
+- durationInSeconds (integer)
+- steps (integer
+- distanceInMeters (float)
+- activeKilocalories (integer)
