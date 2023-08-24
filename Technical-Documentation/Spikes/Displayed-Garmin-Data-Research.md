@@ -15,6 +15,14 @@ The returned activity summary field may contain many parameters but the key fiel
 - maxHeartRateInBeatsPerMinute (float)
 - maxSpeedInMetersPerSecond (float)
 - steps (integer)
+- isParent (boolean) - activities can have parent or child activities and if this field is present it will tell us if this activity is a parent activity, a parent activity for example is an activity type of MULTI_SPORT
+- parentSummaryId (string) - will be present if isParent is true
 
-Then each of the samples will also return many parameters 
+Then each of the samples will also return many parameters but some of the following would be the important fields for us:
+- startTimeInSeconds (integer) - start time of the sample as UTC timestamp
+- hearRate (integer) - in beats per minute
+- speedMetersPerSecond (float) - this field is not supported for pool swimming activities
+- stepsPerMinute (float)
+- totalDistanceInMeters (float)
+- powerInWatts (float) - this field can be used for the calories graph
 
