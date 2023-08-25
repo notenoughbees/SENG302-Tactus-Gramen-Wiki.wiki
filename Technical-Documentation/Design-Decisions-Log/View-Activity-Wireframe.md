@@ -6,7 +6,7 @@ Button for uploading Garmin data, and graphs for Garmin stats:
 
 NOTE: The Garmin information only shows for **personal** activites (and that you own)! Since personal activities can only have Fact statistics added to them (these are the only relevant ones), this wireframe doesn't show the other widgets in the Stats dashboard section because they won't be there.
 
-![image.png](uploads/8e879e55a7fb2cd60009a4eb1ac6b853/image.png)
+![image](uploads/5487d951529775fa331f2ccd441e0c6c/image.png)
 
 
 **"Upload Garmin Data" Modal**
