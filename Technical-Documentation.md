@@ -43,3 +43,5 @@
 [Schema Documentation](Technical%20Documentation/Schema%20Documentation)
 
 [SearchService](Technical%20Documentation/SearchService)
+
+[Toasts](Technical%20Documentation/Toasts)
