@@ -1,11 +1,16 @@
 # Toasts
+
 ![image](uploads/cf52a77bca57d34b097421dc4c85b1f4/image.png)
 
 ## How to add toasts
+
 #### Creating a toast
-To add a toast, you first must instantiate a Toast object through the Toaster interface, implemented with the builder pattern.
-The body and header values are required with the ability to override the default values of other fields. The fields of a toast include:
-- header 
+
+To create a toast you can use any concrete class implementing the `Toaster` interface e.g. `DefaultToaster`. The `Toaster` interface provides the structure for a builder pattern. The `DefaultToaster` can either be directly instantiated which is useful for creating many toasts at once (with assistance of the `Toaster.clean()` method), or you can use the static method `Toast.from(String header, String body)` to instantiate a one off `Toaster`. The attributes of the toaster can be set using the builder methods and then a `Toast` can be created using the `Toaster.bake()` method.
+
+When creating a toast, the body and header values are required and optionally, the default values of the other fields can be overridden. The fields of a toast include:
+
+- header
   - The message to be displayed in the header of the toast
 - body
   - The text to go inside the body of a toast
@@ -22,15 +27,21 @@ The body and header values are required with the ability to override the default
   - Sets the time a toast should be deleted from the session in milliseconds.
   - Default: 4000
 
-Example of instantiating a toast object: ![image](uploads/a1c2e030e8561ed08de61caa54b9aff0/image.png)
+Example of instantiating a toast object:
+
+```plaintext
+Toast badTokenToast = Toast
+        .from("Invalid Link", "Your account confirmation link has expired, please register again.")
+        .severityLevel(SeverityLevel.DANGER)
+        .bake();
+```
 
 #### Displaying the toast
-To add the toast to our application, all you need to do is call the addToasts() method from any controller method and pass in any toasts you'd like to display to the user.
+
+To display the toast on our application, all you need to do is call the `addToasts()` method within any controller method and pass in any amount of toasts you'd like to display to the user. The `addToasts()` method is defined in the `modelController.java` class, therefore the controller you wish to add the toast in must extend the model controller.
 
 Update password post mapping example: ![image](uploads/8144a3c8b091b2b98739e1e95d55a226/image.png)
 
 ## Class Diagrams
+
 ![image](uploads/650865713866e12cd0b1dd33c2f7af03/image.png)
-
-
- 
