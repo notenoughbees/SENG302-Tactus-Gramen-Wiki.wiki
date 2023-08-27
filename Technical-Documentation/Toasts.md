@@ -1,5 +1,3 @@
-# Toasts
-
 ![image](uploads/cf52a77bca57d34b097421dc4c85b1f4/image.png)
 
 ## How to add toasts
