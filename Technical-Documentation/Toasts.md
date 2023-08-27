@@ -22,7 +22,7 @@ The body and header values are required with the ability to override the default
   - Sets the time a toast should be deleted from the session in milliseconds.
   - Default: 4000
 
-Example of instaniating a toast object: ![image](uploads/a1c2e030e8561ed08de61caa54b9aff0/image.png)
+Example of instantiating a toast object: ![image](uploads/a1c2e030e8561ed08de61caa54b9aff0/image.png)
 
 #### Displaying the toast
 To add the toast to our application, all you need to do is call the addToasts() method from any controller method and pass in any toasts you'd like to display to the user.
