@@ -6,7 +6,7 @@
 
 #### Creating a toast
 
-To create a toast you can use any concrete class implementing the `Toaster` interface e.g. `DefaultToaster`. The `Toaster` interface provides the structure for a builder pattern. The `DefaultToaster` can either be directly instantiated which is useful for creating many toasts at once (with assistance of the `Toaster.clean()` method), or you can use the static method `Toast.from(String header, String body)` to instantiate a one off `Toaster`. The attributes of the toaster can be set using the builder methods (see [class diagrams](#class-diagrams) below and then a `Toast` can be created using the `Toaster.bake()` method.
+To create a toast you can use any concrete class implementing the `Toaster` interface e.g. `DefaultToaster`. The `Toaster` interface provides the structure for a builder pattern. The `DefaultToaster` can either be directly instantiated which is useful for creating many toasts at once (with assistance of the `Toaster.clean()` method), or you can use the static method `Toast.from(String header, String body)` to instantiate a one off `Toaster`. The attributes of the toaster can be set using the builder methods (see [class diagrams](#class-diagrams) below) and then a `Toast` can be created using the `Toaster.bake()` method.
 
 When creating a toast, the body and header values are required and optionally, the default values of the other fields can be overridden. The fields of a toast include:
 
