@@ -12,6 +12,7 @@ When creating toasts, our main goal aside from notifying the user of an action, 
 - Users logged in on the same account but on different computers should not get the same toasts.
 
 ### Solutions
+#### Storage
 In order to make toasts persist between pages, we needed to store the toasts somewhere when they were created and retrieve them each time the user fetches a page. The options we considered for this were
 - On the browser
   - In cookies
@@ -36,6 +37,9 @@ In order to make toasts persist between pages, we needed to store the toasts som
   - Session scoped beans don't work well with multithreading (e.g. when running unit tests in parallel)
 
 In the end, we decided to go with storing the toasts on server side sessions as it met our requirements for having the toasts unique to a session, being cleared when a user logs in or out, we don't need to encode any Java objects as JSON as we can create Toast Java objects and use them directly in thymeleaf, and we don't have a limitation on the size of Toasts and how much space they take up.
+
+#### Implementation
+To make toasts session based, a manager class ToastLoaf is defined as a session scoped bean in our main MvcConfiguration class. The toast manager class essentially serves as a wrapper around a HashMap that stores all the toasts for a given session and provides some logic for making sure that toasts are limited to the amount of hops/page changes they can be displayed on. This bean is injected into the ModelController which provides protected methods that the subclasses can use to add toasts to the session they are operating in.
 
 ## How to add toasts
 
