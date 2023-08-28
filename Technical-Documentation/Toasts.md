@@ -1,5 +1,42 @@
 ![image](uploads/cf52a77bca57d34b097421dc4c85b1f4/image.png)
 
+## Contents
+[[_TOC_]]
+
+## Design decisions and Architecture
+### Problems and Goals
+When creating toasts, our main goal aside from notifying the user of an action, was to make toasts carry over between pages, similar to how they would act on a SPA such as React. However, unlike SPAs, we have to refresh the page and thus any toasts generated on one page would disappear on the next. Some other challenges we faced were:
+- Toasts should Disappear after being displayed long enough
+- Toasts should be easy to create
+- Toasts generated for a logged in user should not be displayed for a logged out user
+- Users logged in on the same account but on different computers should not get the same toasts.
+
+### Solutions
+In order to make toasts persist between pages, we needed to store the toasts somewhere when they were created and retrieve them each time the user fetches a page. The options we considered for this were
+- On the browser
+  - In cookies
+  - In local storage
+- In the database associated to the user
+- In server side session storage
+### Downsides of each method
+- Cookies
+  - Needs to be cleared when the user logs out and logs in
+  - Must encode the toasts as json then again into url safe strings (and decode them in reverse when retrieving)
+  - Only 4MB of storage which is quickly taken up as url encoding increases the size of stored toasts
+- Local storage
+  - Has to be explicitly cleared when the user logs out or logs in
+  - Cannot set and remove items from it directly in spring, have to pass it into JavaScript first
+  - Must encode toasts as json and decode it as json when going between JavaScript and JS
+- Database
+  - Toasts will appear for all users logged into the same account but we only want them to appear for a single session
+  - Toasts would be fetched quite often and adds extra overhead on the database
+- Server side session storage
+  - Need to create session scoped beans
+  - Need to force sessions to be created every time a user visits the application (instead of being created lazily)
+  - Session scoped beans don't work well with multithreading (e.g. when running unit tests in parallel)
+
+In the end, we decided to go with storing the toasts on server side sessions as it met our requirements for having the toasts unique to a session, being cleared when a user logs in or out, we don't need to encode any Java objects as JSON as we can create Toast Java objects and use them directly in thymeleaf, and we don't have a limitation on the size of Toasts and how much space they take up.
+
 ## How to add toasts
 
 #### Creating a toast
