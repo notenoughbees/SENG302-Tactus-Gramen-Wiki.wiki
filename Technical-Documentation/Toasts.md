@@ -39,7 +39,20 @@ In order to make toasts persist between pages, we needed to store the toasts som
 In the end, we decided to go with storing the toasts on server side sessions as it met our requirements for having the toasts unique to a session, being cleared when a user logs in or out, we don't need to encode any Java objects as JSON as we can create Toast Java objects and use them directly in thymeleaf, and we don't have a limitation on the size of Toasts and how much space they take up.
 
 #### Implementation
-To make toasts session based, a manager class ToastLoaf is defined as a session scoped bean in our main MvcConfiguration class. The toast manager class essentially serves as a wrapper around a HashMap that stores all the toasts for a given session and provides some logic for making sure that toasts are limited to the amount of hops/page changes they can be displayed on. This bean is injected into the ModelController which provides protected methods that the subclasses can use to add toasts to the session they are operating in.
+To make toasts session based, a manager class ToastLoaf is defined as a session scoped bean in our main MvcConfiguration class. The toast manager class essentially serves as a wrapper around a HashMap that stores all the toasts for a given session and provides some logic for making sure that toasts are limited to the amount of hops/page changes they can be displayed on. This bean is injected into the ModelController which provides protected methods that the other controller classes can use to add toasts to the session they are operating in.
+
+#### Patterns
+To create toast objects which are displayed on the view, a builder class and pattern is used to make it easier to create toasts with different properties.
+| <\<interface\>> Builder| <\<interface\>> Toaster|
+| ------ | ------ |
+| + reset()    |    + clean()|    |
+|  + stepA(...)  |   + header(header: String)     |
+|  + stepB(...)  |   + body(header: String)     |
+|  + stepC(...)  |   + severityLevel(severityLevel: SeverityLevel)     |
+|  + stepD(...)  |   + bitesLeft(bitesLeft: int)     |
+|  + stepE(...)  |   + deleteTime(deleteTime: int)     |
+|  + stepF(...)  |   + displayTime(displayTime: int)     |
+|  + build()  |   + bake()     |
 
 ## How to add toasts
 
