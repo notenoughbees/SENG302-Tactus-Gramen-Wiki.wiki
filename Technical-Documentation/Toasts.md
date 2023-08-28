@@ -44,7 +44,7 @@ To make toasts session based, a manager class ToastLoaf is defined as a session 
 #### Patterns
 To create toast objects which are displayed on the view, a builder class and pattern is used to make it easier to create toasts with different properties.
 | <\<interface\>> Builder | <\<interface\>> Toaster|                               |
-| ------------            | ------------------------------------------------------ |
+| ----------------------- | ------------------------------------------------------ |
 | + reset()               | + clean()|                                             |
 | + stepA(...)            | + header(header: String): Toaster                      |
 | + stepB(...)            | + body(header: String): Toaster                        |
@@ -54,8 +54,9 @@ To create toast objects which are displayed on the view, a builder class and pat
 | + stepF(...)            | + displayTime(displayTime: int): Toaster               |
 | + build()               | + bake(): Toast                                        |
 
+
 | ConcereteBuilderA       | DefaultToaster                                         |
-| ------------            | ------------------------------------------------------ |
+| ----------------------- | ------------------------------------------------------ |
 | + reset()               | + clean()|                                             |
 | + stepA(...)            | + header(header: String): Toaster                      |
 | + stepB(...)            | + body(header: String): Toaster                        |
