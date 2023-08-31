@@ -124,7 +124,7 @@ To start off, if you want to create a toast within another JavaScript file which
 import { Toast, toastManager } from "./toasts.js";
 ```
 
-3. Create a new JavaScript Toast object. Note that there are [optional parameters](#JavaScript-Toast-Options) (which have default values) to this object, but the "required" ones are `header` and `body`
+3. Create a new JavaScript Toast object. Note that there are [optional parameters](#javaScript-toast-options) (which have default values) to this object, but the "required" ones are `header` and `body`
 ```
 const myNewToast = new Toast({
                     header: "This is a toast header",
