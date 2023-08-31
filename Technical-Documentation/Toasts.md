@@ -94,7 +94,7 @@ When creating a toast, the body and header values are required and optionally, t
 
 Example of instantiating a toast object:
 
-```plaintext
+```java
 Toast badTokenToast = Toast
         .from("Invalid Link", "Your account confirmation link has expired, please register again.")
         .severityLevel(SeverityLevel.DANGER)
@@ -112,7 +112,7 @@ All JavaScript components required to create and display toasts using client sid
 
 To start off, if you want to create a toast within another JavaScript file which is then imported into the page which you want to create the toast on, then your module must import the required components which are exported from the toast.js module. To do this you must first import your new JS file into the desired page declared as a JavaScript "module".
 1. Import your new JS module in the header of the page you want it in (below the default header imports).
-```
+```html
 <head>
     <th:block th:insert="~{fragments/global/header.html :: headerContent}"></th:block>
     <script defer type="module" th:src="@{/javascript/garminActivityLink.js}"></script>
@@ -120,12 +120,12 @@ To start off, if you want to create a toast within another JavaScript file which
 ```
 
 2. Import `Toast` class and `toastManager` instance into your new JS module. Make sure the import is at the top of the file.
-```
+```javascript
 import { Toast, toastManager } from "./toasts.js";
 ```
 
 3. Create a new JavaScript Toast object. Note that there are [optional parameters](#javascript-toast-options) (which have default values) to this object, but the "required" ones are `header` and `body`
-```
+```javascript
 const myNewToast = new Toast({
                     header: "This is a toast header",
                     body: "This is a toast body",
@@ -133,7 +133,7 @@ const myNewToast = new Toast({
 ```
 
 4. Display the toast on the screen by adding it to the `toastManager`.
-```
+```javascript
 toastManager.add(myNewToast);
 ```
 
