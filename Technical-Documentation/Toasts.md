@@ -148,14 +148,31 @@ For example:
 is all that is required.
 
 The full range of arguments consist of:
-- toastEl: HTMLDivElement (root toast element, should not be passed in, used by Toast.from(rootEl))
-- id: number (should not be passed in, only used by toastManager class)
-- header: string (required)
-- body: string (required)
-- hasBeenDisplayed: boolean (should not be passed in)
-- severityLevel: string (optional, default "success". same options as the SeverityLevel Java enum)
-- deleteDelay: number (optional, default 4000, amount of time to wait until deleting the toast from the client's session)
-- displayDelay: number (optional, default 6000, amount of time to display the toast for) 
+- toastEl: HTMLDivElement
+  - root toast element
+  - should not be passed in
+  - used by Toast.from(rootEl)
+- id: number
+  - should not be passed in
+  - only used by toastManager class
+- header: string
+  - required
+- body: string
+  - required
+- hasBeenDisplayed: boolean
+  - should not be passed in
+- severityLevel: string
+  - optional
+  - default "success"
+  - same options as the SeverityLevel Java enum
+- deleteDelay: number
+  - optional
+  - default 4000
+  - amount of time to wait until deleting the toast from the client's session
+- displayDelay: number
+  - optional
+  - default 6000
+  - amount of time to display the toast for
 
 ## Class Diagrams
 
