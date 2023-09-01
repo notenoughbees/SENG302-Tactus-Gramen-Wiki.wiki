@@ -7,7 +7,7 @@ To retrieve user information from the Garmin API the user must first allow acces
 After performing OAuth, the user access tokens and token secrets are useful outputs for us. These are sent with every request for a user's data collected by Garmin Connect. They are essentially user passwords allowing us to access a specific user's data.
 
 The Access token is stored in the database as a `GarminAccessToken` broken down into the two parts, token and secret. However, when making a request to Garmin using [ScribeJava](/Technical-Documentation/Spikes/Scribe-Java-Spike-Log), we must use an OAuth1AccessToken to make the request as outlined in the ["getting started"](https://github.com/scribejava/scribejava/wiki/Getting-Started#step-five-sign-request) documentation. This can be done using the `getAccessToken()` method of a `GarminAccessToken` e.g. `garminAccessToken.getAccessToken()`.
-```
+```java
 // Example from https://github.com/scribejava/scribejava/wiki/Getting-Started#step-five-sign-request
 final OAuthRequest request = new OAuthRequest(Verb.GET, "https://api.twitter.com/1.1/account/verify_credentials.json");
 service.signRequest(accessToken, request); // the access token from step 4
