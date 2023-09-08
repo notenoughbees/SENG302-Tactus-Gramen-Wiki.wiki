@@ -30,7 +30,9 @@
 
 [Sport pitch graphical representation log](Technical-Documentation/Spikes/Create-graphical-representation-of-a-sport-pitch-spike)
 
-[Scribe Java OAuth](Technical-Documentation/Spikes/scribejava)
+[Scribe Java OAuth](Technical-Documentation/Spikes/Scribe-Java-Spike-Log)
+
+[Garmin Connect Connection](Technical-Documentation/Spikes/Garmin-Connect-Spike-Log)
 
 #### General / Other
 
