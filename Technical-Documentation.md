@@ -34,6 +34,8 @@
 
 [Garmin Connect Connection](Technical-Documentation/Spikes/Garmin-Connect-Spike-Log)
 
+[Luxon/Chartjs-adapter-luxon](Technical-Documentation/Spikes/Luxon)
+
 #### General / Other
 
 [Environmental Variables Setup Guide](Technical%20Documentation/Environmental%20Variables%20Setup%20Guide)
