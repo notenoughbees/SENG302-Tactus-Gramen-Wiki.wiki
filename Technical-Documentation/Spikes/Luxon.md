@@ -12,6 +12,7 @@ When creating a graph with time on the x-axis using [chartjs](/Technical-Documen
 - [spacetime](https://github.com/spencermountain/spacetime) and [chartjs-adapter-spacetime](https://github.com/nfinished/chartjs-adapter-spacetime)
   - Parts of the chartjs-adapter-spacetime library is based on Chartjs-adapter-luxon
   - Could not find spacetime or chartjs-adapter-spacetime on webjars
+
 So really, the only alternative possible was moment.js (which Luxon is based on) and date-fns.
 However, when it comes to using the libraries with chart.js, there is virtually no difference as the features are all handed in the background via chart.js. No matter which library chosen, it is simply changing the scale type to 'time' in the Chart.
 
