@@ -34,7 +34,7 @@ Pros:
 Cons:
 - Needed to figure out which JavaScript file to import from Luxon and Chartjs-adapter-luxon from the webjar
 
-Finding the date time library and Adapter library only took a few minutes due to the list of recommended libraries provided by Chart.js. Finding the webjar imports was also really simple as it was just a quick search on the official Webjar site. The hardest part of the whole process, including creating the Chartjs graphs using the extention was finding the path to the correct file to import from each library. In the end, I found out that I needed to import `/luxon/3.4.0/build/global/luxon.min.js` and `/chartjs-adapter-luxon/1.0.0/dist/chartjs-adapter-luxon.js`.
+Finding the date time library and Adapter library only took a few minutes due to the list of recommended libraries provided by Chart.js. Finding the webjar imports was also really simple as it was just a quick search on the official Webjar site. The hardest part of the whole process, including creating the Chartjs graphs using the extention was finding the path to the correct file to import from each library. In the end, I found out that I needed to import `/luxon/3.4.3/build/global/luxon.min.js` and `/chartjs-adapter-luxon/1.3.1/dist/chartjs-adapter-luxon.umd.js`.
 
 ## Implementation
 ### Webjars
