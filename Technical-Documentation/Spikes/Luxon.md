@@ -5,7 +5,7 @@ When creating a graph with time on the x-axis using [chartjs](/Technical-Documen
 
 ## Alternatives to using Luxon and Chartjs-adapter-luxon
 - [dayjs](https://github.com/iamkun/dayjs) and [chartjs-adapter-dayjs-4](https://github.com/bolstycjw/chartjs-adapter-dayjs-4)
-  - Could not find chartjs-adapter-dayjs-x.y.z on webjars (But can deploy it on webjars)
+  - Could not find chartjs-adapter-dayjs-x.y.z on webjars (But can deploy it on webjars via the npm package)
 - [date-fns](https://github.com/date-fns/date-fns) and [chartjs-adapter-date-fns](https://github.com/chartjs/chartjs-adapter-date-fns)
 - [moment.js](https://github.com/moment/moment) and [chartjs-adapter-moment](https://github.com/chartjs/chartjs-adapter-moment)
   - moment.js is marked as legacy code now and it is advised to use another library
