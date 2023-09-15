@@ -47,3 +47,15 @@ Person responsible: Angus
 2. Tasks should be in a Given, When, Then format.
 3. We will conduct a weather check after every standup.
 4. Collocated sessions will occur directly after every standup session (Monday after 3:15pm and Thursday after 4:15pm), for a minimum of 2 hours.
+
+## Sprint 6
+
+![IMG_20230915_170303](uploads/22050c1f18c4c342697fb40034c69580/IMG_20230915_170303.jpg)
+
+![IMG_20230915_170312](uploads/a3e45f738f899f45f450b78e7e9ad4fc/IMG_20230915_170312.jpg)
+
+### Action Items
+1. XXX\
+2. XXX\
+3. XXX\
+4. XXX\
