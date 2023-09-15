@@ -1,10 +1,12 @@
-# Team Name
+# App Name & Logo
 
-We are team 600
+App name: 
 
-# Team Logo
+_Tactus Gramen_
 
-Coming...
+App logo:
+
+![logo_design_3](uploads/93eb9160d86629f18bc113fc7708682e/logo_design_3.png)
 
 # Student Fact Sheets
 
@@ -32,7 +34,7 @@ Each person has their own calendar/colour. This link gives admin access to all c
 | [Sprint 3](https://docs.google.com/presentation/d/1cDdXACg_WJh0iq-sVtLmNtSBh5O1a6UVn29P0OEtI9s/edit?usp=sharing) | Bede, Danielle, Justin, Nathan, Priscilla |
 | [Sprint 4](https://docs.google.com/presentation/d/1Lh7eqauy4TxdExaXjcFSI60t_bl7nQ-e_xn8P3KYNrE/edit?usp=sharing) | Danielle, Justin, Angus, Jackie, Nathan |
 | [Sprint 5](https://docs.google.com/presentation/d/1usoM7zF5TImMlkhhNZUvFwJEGKfbNmz7vsO0GGmMEQQ/edit?usp=sharing) | Jackie, Angus, Priscilla, Danielle, Bede |
-| Sprint 6 |  |
+| [Sprint 6](https://docs.google.com/presentation/d/1iqFJ1cgd-cwMCc7HeVxuBTkhPqf7wPNqQx5df2O3-cI/edit?usp=sharing) | Priscilla, Jackie, Justin, Nathan |
 | Sprint 7 |  |
 
 # Sprint Retrospectives
