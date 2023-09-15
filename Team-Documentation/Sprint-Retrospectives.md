@@ -50,9 +50,13 @@ Person responsible: Angus
 
 ## Sprint 6
 
+![20230915_170533](uploads/cd352edaf9ddfdd700308c5c09df88af/20230915_170533.jpg)
+
+![20230915_170536](uploads/009b4d1726ec49b7311ac9c1a1449451/20230915_170536.jpg)
+
 #### Action items
 
-1. After finishing a task, test all the acs relating to current and previously completed tasks in the manual test document.
+1. After finishing a task, test all the ACs relating to the current and previously completed tasks in the manual testing document.
 2. During planning, if a task is estimated at >6hrs, break it down.
-3. After planning every puts their schedule in the calendar and at the end of every standup, Bede brings up the calendar.
-4. Add DoD to merge request template. At the end of every standup, Jackie will bring up the action items to reminded the team.
+3. After planning, everyone puts their schedule in the team calendar and at the end of every standup, Bede brings up the calendar.
+4. Add DoD to merge request template. At the end of every standup, Jackie will bring up the action items to remind the team.
