@@ -57,6 +57,6 @@ Person responsible: Angus
 #### Action items
 
 1. After finishing a task, test all the ACs relating to the current and previously completed tasks in the manual testing document.
-2. During planning, if a task is estimated at >6hrs, break it down.
+2. During planning, if a task is estimated at >6hrs, break it down unless accounting for necessary pair programming time.
 3. After planning, everyone puts their schedule in the team calendar and at the end of every standup, Bede brings up the calendar.
 4. Add DoD to merge request template. At the end of every standup, Jackie will bring up the action items to remind the team.
