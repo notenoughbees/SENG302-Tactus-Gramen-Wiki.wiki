@@ -50,7 +50,7 @@ Epic Minecraft hub parkour made by the one the only Danielle Sim. 2hrs one way (
 ![image](uploads/f1654c0794e3114c878318359f4716bc/image.png)
 
 Pros:
-* ~~Wheelchair accessible~~
+* ~~Wheelchair accessible~~ (maybe?)
 * Cool builds
 * No travel costs
 * Minecraft
