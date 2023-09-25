@@ -63,6 +63,7 @@ Cons:
 
 # 5. Ryde Falls
 WHO DOESNT LIKE WATERFALLS? 6hr loop [MAP](https://www.doc.govt.nz/parks-and-recreation/places-to-go/canterbury/places/oxford-forest-conservation-area/things-to-do/tracks/ryde-falls-tracks/)
+
 ![image](uploads/cb171d93219ed68f90b696c696b64080/image.png)
 
 Pros:
@@ -75,6 +76,9 @@ Cons:
 * 1hr drive from CHCH
 * Will take up the entire day
 * Trees do be falling!
+
+
+
 
 
 
