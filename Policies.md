@@ -46,11 +46,11 @@ All strikes will be documented within our wiki in a **journal of warnings**.
 
 Journal of Warnings
 
-| Date | Name | Event | Strike Number |
-|------|------|-------|---------------|
-| 13/07/23 | Justin | Standup | 1 |
-| 21/07/23 | Bede | Demo planning | 1 |
-| 21/07/23 | Sofonias | Demo planning | 1 |
+| Date | Name | Event | Strike Number | Expired |
+|------|------|-------|---------------|---------|
+| 13/07/23 | Justin | Standup | 1 |true|
+| 21/07/23 | Bede | Demo planning | 1 |true|
+| 21/07/23 | Sofonias | Demo planning | 1 |true|
 
 Each strike expires after 3 consecutive formal sessions without receiving another strike.
 
